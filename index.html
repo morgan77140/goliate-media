@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace partenaires Goliate Intimacy</title>
+<meta name="claude:search" content="Portail multilingue (français, anglais, espagnol) d'assets pour les partenaires et revendeurs d'une marque de cosmétiques intimes bio. On y trouve les produits avec leurs EAN, la charte graphique (logo, couleurs, typographies), une médiathèque photo et vidéo, le catalogue, les fiches techniques et les certifications, chaque rubrique ouvrant le dossier de téléchargement. Style marque en vert forêt et rose, grandes photos, à la manière d'un brand portal ou d'un press kit en ligne.">
+
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FEFCF6,#08241a);--ink:light-dark(#0D3B26,#F3EEE4);--soft:light-dark(#4a6457,#b9c9bf);
+--forest:#0D3B26;--mid:#3B8461;--rose:#E692AE;--rose2:#E6BBD4;--cta:#E17977;--orange:#DE5B35;--blue:#A8C7E7;
+--card:light-dark(#fff,#0f3326);--line:light-dark(#e6e1d6,#1e4a39);--pink:light-dark(#F4C9D6,#3a1e2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Helvetica,Arial,sans-serif;font-weight:700;line-height:1.05;margin:0 0 .5em;font-stretch:normal}
+h1{font-size:clamp(34px,5vw,54px)}h2{font-size:clamp(28px,3.6vw,44px)}h3{font-size:19px;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 24px;border-radius:1000px;background:var(--cta);color:#fff;text-decoration:none;font:700 15px Helvetica,Arial,sans-serif;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px)}
+.logo{width:120px;flex:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{filter:brightness(0) invert(1)}}
+:root[data-theme=dark] .logo{filter:brightness(0) invert(1)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;font:700 14px Helvetica,Arial,sans-serif;padding:12px 12px;border-radius:1000px}
+nav a:hover{background:var(--pink)}
+.bar .btn{flex:none;padding:8px 18px;font-size:14px}
+@media(max-width:800px){.bar{flex-wrap:wrap;gap:6px 12px}nav{order:3;flex-basis:100%}}
+
+/* hero */
+.hero{background:var(--pink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(78vh,640px)}
+.hero .txt{padding:clamp(32px,6vw,80px) max(5vw,16px);display:flex;flex-direction:column;justify-content:center}
+.hero .ph{background:url(img/hero.jpg) center 30%/cover;min-height:360px}
+.hero h1{color:var(--forest)}
+:root[data-theme=dark] .hero h1{color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero h1{color:#fff}}
+.hero .lead{color:inherit;opacity:.85}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero .ph{order:-1;min-height:300px}}
+
+/* quick tiles */
+.film{position:relative;min-height:min(82vh,640px);display:grid;align-items:end;overflow:hidden;color:#fff;background:#0D3B26}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,59,38,.05) 25%,rgba(13,59,38,.88))}
+.film .ov{position:relative;z-index:1;padding:clamp(32px,6vw,80px) max(5vw,16px);max-width:820px}
+.film p{white-space:pre-line}.film h2{font-size:clamp(36px,5.4vw,64px);margin-bottom:.3em}.film p{font-size:19px;opacity:.92}.film .kick{color:#F4C9D6}
+.film .btn{margin-top:6px}
+.mos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(150px,20vw,270px);grid-auto-flow:dense;gap:14px;margin-top:30px}
+.mos figure{margin:0;border-radius:22px;overflow:hidden;position:relative}
+.mos img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.mos figure:hover img{transform:scale(1.04)}
+.mos .t{grid-row:span 2}.mos .w{grid-column:span 2}
+.mos figcaption{position:absolute;left:12px;bottom:12px;background:rgba(254,252,246,.9);color:#0D3B26;padding:5px 12px;border-radius:99px;font:700 13px Helvetica,Arial,sans-serif}
+@media(max-width:700px){.mos{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:42vw}}
+.js video{width:100%;border-radius:24px;aspect-ratio:3/2;object-fit:cover;margin-top:12px;display:block}
+.pf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);background:var(--card);border-radius:24px;padding:clamp(20px,3vw,36px);margin-bottom:32px;box-shadow:0 2px 12px rgba(13,59,38,.08)}
+.pf h3{font-size:24px}.pf .dls{margin-top:14px}
+.bl{margin:0;display:grid;gap:14px}.bl div{border-left:3px solid var(--rose);padding-left:14px}
+.bl dt{font:700 13px Helvetica,Arial,sans-serif;color:var(--mid);text-transform:uppercase;letter-spacing:.06em}
+.bl dd{margin:2px 0 0;font:700 23px/1.2 Helvetica,Arial,sans-serif}
+@media(max-width:760px){.pf{grid-template-columns:1fr}}
+.rules{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);margin-top:36px}
+@media(max-width:760px){.rules{grid-template-columns:1fr}}
+ol.laws{margin:12px 0 0;padding:0;list-style:none;counter-reset:l;display:grid;gap:8px}
+ol.laws li{counter-increment:l;display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;font-size:17px}
+ol.laws li::before{content:counter(l);font:700 22px/1 Helvetica,Arial,sans-serif;color:var(--orange)}
+.fd{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.fd img{border-radius:24px;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;width:100%}
+.fd blockquote{margin:0;font:400 clamp(22px,2.4vw,30px)/1.35 Helvetica,Arial,sans-serif;color:var(--ink)}
+.fd blockquote::before{content:"“";display:block;font-size:80px;line-height:.6;color:var(--rose);margin-bottom:8px}
+.fd cite{display:block;margin-top:18px;font:700 15px Helvetica,Arial,sans-serif;font-style:normal;color:var(--mid)}
+@media(max-width:760px){.fd{grid-template-columns:1fr}}
+.big.cvh{white-space:pre-line;max-width:none}
+.shop{background:linear-gradient(180deg,#0D3B26 0%,#123f2b 100%);color:#F3EEE4}
+.shop h2,.shop h3{color:#F3EEE4}.shop .kick{color:#F4C9D6}.shop .lead{color:#d8e4dc;max-width:62ch}
+.shop-hero{margin:32px 0 0;position:relative;border-radius:28px;overflow:hidden;background:#fff}
+.shop-hero img{width:100%;display:block}
+.shop-hero figcaption,.shop-duo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,59,38,.82);color:#F3EEE4;padding:7px 14px;border-radius:99px;font:700 13px Helvetica,Arial,sans-serif;backdrop-filter:blur(4px)}
+.shop-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.shop-duo figure{margin:0;position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3}
+.shop-duo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}.shop-duo figure:hover img{transform:scale(1.04)}
+@media(max-width:700px){.shop-duo{grid-template-columns:1fr}}
+.shop-h{margin:48px 0 18px;font-size:clamp(24px,2.6vw,32px)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.tips div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:24px}
+.tips img{width:56px;height:56px;object-fit:contain;margin-bottom:14px}
+.tips b{display:block;font:700 18px/1.25 Helvetica,Arial,sans-serif;margin-bottom:8px;color:#fff}
+.tips span{color:#cfdcd3;font-size:15px}
+.kit{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:28px;background:#E692AE;color:#0D3B26;border-radius:26px;padding:clamp(22px,4vw,40px)}
+.kit h3{color:#0D3B26;font-size:clamp(22px,2.4vw,30px);margin:4px 0 8px}.kit .kick{color:#0D3B26;opacity:.8}.kit p{margin:0}
+.kit-b{display:grid;gap:10px;justify-items:end}.kit-b a{min-width:min(100%,280px)}
+.kit-b a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#FDF2DC;color:#0D3B26;text-decoration:none;font-weight:700;padding:14px 18px;border-radius:14px;transition:transform .2s}
+.kit-b a:hover{transform:translateX(4px)}
+@media(max-width:760px){.kit{grid-template-columns:1fr}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px}
+@media(min-width:900px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:150px;padding:20px;border-radius:20px;text-decoration:none;color:var(--forest);transition:transform .2s}
+.tile:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+.tile b{font:700 20px/1.15 Helvetica,Arial,sans-serif}
+.tile span{font-size:15px}
+.tile svg{width:30px;height:30px}
+
+/* brand */
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two img{border-radius:3.2rem;aspect-ratio:4/5;object-fit:cover;width:100%}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.facts div{border-top:2px solid var(--mid);padding-top:10px}
+.facts b{display:block;font:700 28px Helvetica,Arial,sans-serif}
+@media(max-width:480px){.facts{grid-template-columns:1fr}}
+
+/* unique band */
+.dark{background:var(--forest);color:#F3EEE4}
+.dark .lead{color:#c9d8cf}
+.uniq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px);align-items:center}
+.uniq img{border-radius:24px}
+.pt{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid #2a5a44}
+.pt:last-child{border:0}
+.pt svg{width:44px;height:44px;stroke:#F3EEE4;fill:none;stroke-width:1.6}
+.pt h3{margin:0 0 4px}.pt p{margin:0;color:#c9d8cf}
+@media(max-width:760px){.uniq{grid-template-columns:1fr}}
+
+/* products */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 24px}
+.chips button{min-height:44px;padding:8px 18px;border-radius:1000px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:700 14px Helvetica,Arial,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--forest);border-color:var(--forest);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px}
+.pc{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(13,59,38,.08);display:flex;flex-direction:column}
+.pc .im{aspect-ratio:1;background-color:#fff;display:grid;place-items:center;padding:20px;text-align:center;font:700 22px/1.1 Helvetica,Arial,sans-serif;color:var(--forest);background-size:cover;background-position:center}
+.pc .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pc small{color:var(--soft);font-size:13px}
+.pc .cat{font-size:13px;color:var(--mid);font-weight:700}
+.pc a.dl{margin-top:auto;padding-top:10px;font:700 14px Helvetica,Arial,sans-serif;color:var(--cta);text-decoration:none;min-height:44px;display:flex;align-items:center}
+.pc a.dl:hover{text-decoration:underline}
+
+/* charte */
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.logos div{border-radius:20px;aspect-ratio:16/9;display:grid;place-items:center;padding:12%}
+.logos img{width:100%}
+@media(max-width:600px){.logos{grid-template-columns:1fr}}
+.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.sw button{all:unset;cursor:pointer;border-radius:16px;overflow:hidden;background:var(--card);box-shadow:0 2px 12px rgba(13,59,38,.08)}
+.sw button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.sw i{display:block;height:96px}
+.sw span{display:block;padding:10px 12px;font-size:14px;line-height:1.35}
+.sw b{font:700 15px Helvetica,Arial,sans-serif;display:block}
+.type{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.type div{background:var(--card);border-radius:16px;padding:20px}
+.type .s{font-size:44px;line-height:1;margin-bottom:10px}
+@media(max-width:700px){.type{grid-template-columns:1fr}}
+
+/* gallery */
+.gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 clamp(220px,28vw,340px);margin:0;scroll-snap-align:start}
+.gal img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.gal figcaption{font-size:14px;color:var(--soft);padding-top:6px}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-bottom:12px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:inherit;cursor:pointer;font:700 18px Helvetica,Arial,sans-serif}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:24px}
+.links a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:16px 18px;border-radius:14px;background:var(--card);text-decoration:none;font:700 15px Helvetica,Arial,sans-serif;min-height:56px;box-shadow:0 2px 12px rgba(13,59,38,.06)}
+.links a::after{content:"→";color:var(--cta)}
+.links a small{display:block;font:400 13px Helvetica,Arial,sans-serif;color:var(--soft)}
+
+/* docs */
+.docs .dls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:10px}.docs .dls a{background:var(--card);box-shadow:0 2px 12px rgba(13,59,38,.06)}
+.doc{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:start;padding:20px;border-radius:18px;background:var(--card);text-decoration:none;box-shadow:0 2px 12px rgba(13,59,38,.06)}
+.doc i{width:48px;height:56px;border-radius:8px;display:grid;place-items:center;font:700 12px Helvetica,Arial,sans-serif;font-style:normal;color:#fff}
+.doc b{font:700 16px/1.25 Helvetica,Arial,sans-serif;display:block;margin-bottom:4px}
+.doc span{font-size:14px;color:var(--soft)}
+
+.pinkband{background:var(--pink)}
+.dls{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.dls a{display:grid;grid-template-columns:44px minmax(0,1fr) 24px;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--bg);text-decoration:none;min-height:52px}
+.dls a:hover{outline:2px solid var(--rose)}
+.dls i{font:700 11px Helvetica,Arial,sans-serif;font-style:normal;color:#fff;border-radius:6px;height:30px;display:grid;place-items:center}
+.dls b{font:700 14px/1.25 Helvetica,Arial,sans-serif;display:block}
+.dls small{font-size:13px;color:var(--soft)}
+.dls svg{width:20px;height:20px;stroke:var(--cta);fill:none;stroke-width:2}
+.dlwrap{background:var(--card);border-radius:20px;padding:20px;margin-top:24px}
+.dlwrap h3{margin:0}
+.cert{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.cert .cc{display:block;padding:24px;border-radius:24px;background:var(--card)}
+.cert .cc>b{font:700 22px Helvetica,Arial,sans-serif;display:block;margin:12px 0 6px}
+.cert .cc>svg{width:48px;height:48px;stroke:var(--mid);fill:none;stroke-width:1.6}
+.cert .cc>span{font-size:15px}
+
+footer{background:var(--forest);color:#F3EEE4}
+footer .in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer img{width:130px;filter:brightness(0) invert(1)}
+footer p{margin:0;color:#c9d8cf}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--forest);color:#fff;padding:10px 18px;border-radius:1000px;font:700 14px Helvetica,Arial,sans-serif;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+.lang{display:flex;gap:4px;flex:none}
+.lang button{width:44px;height:44px;border-radius:50%;border:2px solid transparent;background:transparent;padding:8px;cursor:pointer;display:grid;place-items:center}
+.lang svg{width:26px;height:18px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+.lang button[aria-pressed=true]{border-color:var(--cta);background:var(--card)}
+.lang button:not([aria-pressed=true]) svg{opacity:.6}
+.lang button:hover svg{opacity:1}
+@media(max-width:800px){.lang{margin-left:auto}.bar .drive{display:none}}
+.serif{font-family:Helvetica,Arial,sans-serif;font-weight:700;letter-spacing:-.01em}
+h2.serif{font-size:clamp(34px,4.4vw,52px);line-height:1.05}
+h2.big{max-width:18ch}
+.kick{font:700 14px Helvetica,Arial,sans-serif;color:var(--mid);margin-bottom:10px}
+.dark .kick{color:var(--rose)}
+.q{font-size:clamp(22px,2.4vw,28px);line-height:1.25;font-style:italic;margin:18px 0}
+.sig{font-size:26px;font-style:italic;color:var(--cta);margin:18px 0 22px}
+.mf{align-items:start}.mf img{position:sticky;top:90px}
+@media(max-width:760px){.mf img{position:static}}
+.cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;margin-top:28px}
+.cv div{background:#14462f;border-radius:24px;padding:22px}
+.cv img{width:96px;height:96px;object-fit:contain;margin-bottom:12px}
+.cv h3{font-size:20px}.cv p{color:#c9d8cf;margin:0}
+.js{align-items:start}.js img{border-radius:24px;aspect-ratio:3/2;margin-top:12px}
+.js dl{margin:0;display:grid;gap:10px}
+.js dt{font:700 28px Helvetica,Arial,sans-serif}
+.js dd{margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid rgba(13,59,38,.18)}
+.mvp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:32px}
+.mvp div{background:var(--card);border-radius:24px;padding:24px}
+.mvp b{display:block;font:700 15px Helvetica,Arial,sans-serif;color:var(--mid);margin-bottom:8px}
+.mvp p{font:600 22px/1.3 Helvetica,Arial,sans-serif;margin:0}
+@media(max-width:760px){.mvp{grid-template-columns:1fr}}
+.rf{align-items:start}.rf h2.serif{font-size:clamp(26px,2.7vw,34px);line-height:1.1;text-wrap:balance}.rf .q{font-size:clamp(18px,1.7vw,21px)}
+.rf img{border-radius:24px;aspect-ratio:1;object-fit:cover;margin-top:20px}
+ul.no,ul.yes{list-style:none;padding:0;margin:16px 0;display:grid;gap:10px}
+ul.no li,ul.yes li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;font-size:17px}
+ul.no li::before{content:"✕";color:var(--cta);font-weight:700}
+ul.yes li::before{content:"✓";color:var(--mid);font-weight:700}
+.facts4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:clamp(32px,5vw,64px)}
+.facts4 div{border-top:2px solid var(--mid);padding-top:12px}
+.facts4 b{display:block;font:700 30px/1.1 Helvetica,Arial,sans-serif;margin-bottom:6px}
+.facts4 span{color:var(--soft)}
+
+/* burger menu */
+.burger{display:none;align-items:center;gap:8px;min-height:44px;padding:8px 16px 8px 12px;border-radius:1000px;border:1.5px solid var(--line);background:var(--card);color:inherit;cursor:pointer;font:700 14px Helvetica,Arial,sans-serif}
+.burger svg{width:22px;height:22px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.burger .ic-x,.burger[aria-expanded=true] .ic-o{display:none}
+.burger[aria-expanded=true] .ic-x{display:block}
+@media(max-width:1180px){
+ .burger{display:inline-flex;order:2}
+ .bar{flex-wrap:wrap}
+ .lang{margin-left:auto;order:3}
+ .bar .drive{order:4}
+ nav{display:none;order:9;flex-basis:100%;flex-direction:column;gap:2px;padding:8px 0 14px;overflow:visible}
+ nav.open{display:flex}
+ nav a{padding:14px 16px;border-radius:12px;font-size:17px;background:var(--card)}
+}
+@media(max-width:800px){.bar .drive{display:none}.burger b{display:none}.burger{padding:10px;width:46px;justify-content:center}}
+@media(max-width:420px){.logo{width:96px}.lang button{width:40px}}
+
+/* product cards */
+.pc .acts{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:auto;padding-top:10px}
+.pc .acts a{font:700 14px Helvetica,Arial,sans-serif;text-decoration:none;min-height:44px;display:flex;align-items:center}
+.pc .acts a.see{color:var(--forest)}
+:root[data-theme=dark] .pc .acts a.see{color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pc .acts a.see{color:#fff}}
+.pc .acts a.dl{color:var(--cta);margin:0;padding:0}
+.pc .im{cursor:pointer}
+
+/* product page */
+.pdp{position:fixed;inset:0;z-index:8;background:var(--bg);overflow-y:auto;padding-top:var(--hh,70px)}
+body.pdp-open{overflow:hidden}
+.pdp .top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:1240px;margin:0 auto;padding:12px max(5vw,16px);position:sticky;top:0;z-index:3;background:var(--bg)}
+.pdp .top .back{box-shadow:0 2px 10px rgba(13,59,38,.10)}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:1000px;border:1.5px solid var(--line);background:var(--card);color:inherit;font:700 14px Helvetica,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.ph2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.ph2{grid-template-columns:1fr}}
+.pg .main{border-radius:24px;aspect-ratio:1;object-fit:cover;width:100%;background:#fff}
+.thumbs{display:flex;gap:10px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs button{flex:0 0 76px;height:76px;border-radius:14px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:#fff}
+.thumbs button[aria-pressed=true]{border-color:var(--cta)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.pi h1{font:700 clamp(34px,4.4vw,52px)/1.05 Helvetica,Arial,sans-serif;margin:6px 0 10px}
+.pi .sub{font-size:18px;color:var(--soft)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.badges span{padding:6px 14px;border-radius:1000px;background:var(--pink);font:700 13px Helvetica,Arial,sans-serif;color:var(--forest)}
+:root[data-theme=dark] .badges span{color:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .badges span{color:#fff}}
+.sz{width:100%;border-collapse:collapse;margin:8px 0 18px;font-size:15px}
+.sz th{text-align:left;font:700 13px Helvetica,Arial,sans-serif;color:var(--soft);padding:8px 10px;border-bottom:1px solid var(--line)}
+.sz td{padding:12px 10px;border-bottom:1px solid var(--line)}
+.sz td:last-child,.sz th:last-child{text-align:right}
+@media(max-width:600px){.sz.stack thead{display:none}.sz.stack tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.sz.stack td,.sz.stack td:last-child{display:flex;justify-content:space-between;gap:12px;border:0;padding:4px 0;text-align:end}.sz.stack td::before{content:attr(data-l);color:var(--soft);font-size:14px;text-align:start}.sz.stack td:empty{display:none}}
+.psec{margin-top:clamp(36px,5vw,64px)}
+.psec h2{font:700 clamp(28px,3.4vw,40px)/1.1 Helvetica,Arial,sans-serif;margin-bottom:16px}
+.ben{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.ben div{background:var(--card);border-radius:20px;padding:22px;box-shadow:0 2px 12px rgba(13,59,38,.06)}
+.ben h3{font-size:18px}.ben p{margin:0;color:var(--soft)}
+.chg{display:grid;gap:10px}
+.chg div{display:grid;grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr);gap:12px;align-items:center;background:var(--card);border-radius:16px;padding:16px 18px}
+.chg span:first-child{color:var(--soft)}
+.chg i{font-style:normal;color:var(--cta);font-weight:700;text-align:center}
+.chg b{font-weight:400}
+.chg small{display:block;font:700 12px Helvetica,Arial,sans-serif;color:var(--mid);margin-bottom:2px}
+@media(max-width:560px){.chg div{grid-template-columns:1fr}.chg i{transform:rotate(90deg);text-align:left}}
+.io{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.io>div{background:var(--card);border-radius:20px;padding:22px}
+@media(max-width:560px){.io{grid-template-columns:1fr}}
+.ki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin-bottom:16px}
+.ki div{border-top:2px solid var(--mid);padding-top:10px}
+.ki b{display:block;font:700 16px Helvetica,Arial,sans-serif}
+.inci{background:var(--card);border-radius:16px;padding:18px;font-size:15px}
+.inci p{max-width:none;margin:0 0 10px;white-space:pre-line}
+.inci small{color:var(--soft);display:block}
+.copy{margin-top:10px;min-height:40px;padding:6px 16px;border-radius:1000px;border:1.5px solid var(--line);background:transparent;color:inherit;font:700 13px Helvetica,Arial,sans-serif;cursor:pointer}
+.usage p{font-size:17px}
+.proof{background:var(--forest);color:#F3EEE4;border-radius:24px;padding:clamp(22px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center}
+.proof blockquote{margin:0;font:italic 400 clamp(20px,2.2vw,26px)/1.3 Helvetica,Arial,sans-serif}
+.proof cite{display:block;margin-top:12px;font:700 14px Helvetica,Arial,sans-serif;font-style:normal;color:#c9d8cf}
+.proof .st b{display:block;font:700 44px/1 Helvetica,Arial,sans-serif;color:var(--rose)}
+.proof .st div{margin-bottom:14px}.proof small{color:#c9d8cf}
+@media(max-width:760px){.proof{grid-template-columns:1fr}}
+.faq details{background:var(--card);border-radius:14px;margin-bottom:8px}
+.faq summary{cursor:pointer;padding:16px 18px;font:700 16px Helvetica,Arial,sans-serif;list-style:none;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--cta)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 18px 16px;margin:0}
+.pnav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:40px}
+.sxband{background:light-dark(#FBEDE6,#2b1a1e)}
+.sxband .kick{color:#DE5B35}
+.sxio{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px);align-items:start}
+@media(max-width:820px){.sxio{grid-template-columns:1fr}}
+.spec{margin:0;display:grid;border-top:1px solid rgba(13,59,38,.15)}
+.spec div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:12px;padding:11px 0;border-bottom:1px solid rgba(13,59,38,.15);font-size:16px}
+.spec dt{color:var(--soft)}.spec dd{margin:0;font-weight:700;color:light-dark(var(--forest),#fff)}
+.steps{list-style:none;counter-reset:st;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:st;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:14px;font-size:17px;align-items:baseline}
+.steps li::before{content:counter(st);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--forest);color:#fff;font-weight:700;font-size:15px;grid-row:span 2}
+/* Échelle typographique harmonisée (2026-12-18) */
+body h1{font-size:clamp(30px,3.6vw,44px);line-height:1.08}
+body h2,body h2.serif,body .rf h2.serif{font-size:clamp(26px,2.5vw,34px);line-height:1.12;text-wrap:balance}
+body .film h2{font-size:clamp(28px,3vw,38px)}
+body .shop-h,body .kit h3{font-size:clamp(20px,1.8vw,24px)}
+body .pc h3{font-size:17px}
+body .kick,body .film .kick{font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+body .lead,body .sub{font-size:17px;line-height:1.55}
+body .film p{font-size:17px}
+body .q,body .rf .q{font-size:clamp(18px,1.6vw,20px);line-height:1.35}
+body .sig{font-size:20px}
+body .fd blockquote{font-size:clamp(18px,1.7vw,21px);line-height:1.5}
+body .mvp p{font-size:18px;line-height:1.4}
+body .pi h1{font-size:clamp(30px,3.4vw,42px)}
+body .psec h2{font-size:clamp(24px,2.4vw,30px)}
+body .js dt{font-size:clamp(19px,1.7vw,22px)}
+.mkit{background:#FBEDE6;grid-template-columns:minmax(0,1.6fr) auto}.mkit p{font-size:17px;line-height:1.5}.mkit .kit-b a{background:#0D3B26;color:#fff}@media(max-width:700px){.mkit{grid-template-columns:1fr}.mkit .kit-b{justify-items:stretch}}
+.facts4 b{font-size:clamp(19px,2vw,22px);line-height:1.2}
+.pc .im{position:relative}.soonb{position:absolute;top:12px;left:12px;background:var(--forest);color:#fff;font:700 12px/1 Helvetica,Arial,sans-serif;padding:8px 12px;border-radius:99px}
+.soonp{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px 18px;margin:18px 0}.soonp b{display:block;margin-bottom:4px;color:light-dark(var(--forest),#fff)}
+#grid,#nxgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr))}#nxgrid{max-width:760px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a href="#top" aria-label="Goliate Intimacy"><img class="logo" src="img/logo.png" alt="Goliate Intimacy"></a>
+    <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="mainnav"><svg viewBox="0 0 24 24" class="ic-o"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" class="ic-x"><path d="M6 6l12 12M18 6 6 18"/></svg><b data-t="menu"></b></button>
+    <nav aria-label="Menu" id="mainnav">
+      <a href="#marque" data-t="n1"></a>
+      <a href="#produits" data-t="n2"></a>
+      <a href="#sextoys" data-t="n2x"></a>
+      <a href="#charte" data-t="n3"></a>
+      <a href="#medias" data-t="n4"></a>
+      <a href="#documents" data-t="n5"></a>
+      <a href="#certifications" data-t="n6"></a>
+      <a href="#contact" data-t="n7"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language / Idioma">
+      <button type="button" data-l="fr" aria-label="Français" title="Français"><svg viewBox="0 0 30 20"><rect width="10" height="20" fill="#002395"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ED2939"/></svg></button>
+      <button type="button" data-l="en" aria-label="English" title="English"><svg viewBox="0 0 60 40"><clipPath id="u"><rect width="60" height="40"/></clipPath><g clip-path="url(#u)"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0 0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0 0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="12"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></g></svg></button>
+      <button type="button" data-l="es" aria-label="Español" title="Español"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/></svg></button>
+    </div>
+    <a class="btn drive" href="https://drive.google.com/drive/folders/16RakbRLG6x-hUD9D01LCU2yfCnkVT2Wa" target="_blank" rel="noopener" data-t="drive"></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="txt">
+    <h1><span class="h1a">Goliate Intimacy</span><br><span data-t="h1"></span></h1>
+    <p class="lead" data-t="hlead"></p>
+    <div class="row">
+      <a class="btn" href="#produits" data-t="hb1"></a>
+      <a class="btn ghost" href="#charte" data-t="hb2"></a>
+    </div>
+  </div>
+  <div class="ph" role="img" aria-label="Goliate Intimacy"></div>
+</section>
+
+<section class="band"><div class="in"><div class="tiles" id="tiles"></div></div></section>
+
+<section class="film" aria-label="Goliate Intimacy">
+  <video autoplay muted loop playsinline preload="metadata" poster="img/l-poster.jpg" aria-hidden="true"><source src="vid/film-loop.mp4" type="video/mp4"></video>
+  <div class="ov">
+    <p class="kick" data-t="fm_k"></p>
+    <h2 class="serif" data-t="fm_h"></h2>
+    <p data-t="fm_p"></p>
+    <a class="btn" id="fmbtn" href="#" target="_blank" rel="noopener" data-t="fm_btn"></a>
+  </div>
+</section>
+
+<section class="band" id="marque">
+  <div class="in two mf">
+    <img src="img/m-intro-gel-plaisir.jpg" alt="Bougie de massage Goliate Intimacy versée dans une main">
+    <div>
+      <p class="kick" data-t="mf_k"></p>
+      <h2 class="serif" data-t="mf_h"></h2>
+      <p class="lead" data-t="mf_lead"></p>
+      <p class="serif q" data-t="mf_q"></p>
+      <p data-t="mf_p1"></p><p data-t="mf_p2"></p><p data-t="mf_p3"></p><p data-t="mf_p4"></p>
+      <p class="serif sig" data-t="mf_sig"></p>
+      <a class="btn ghost" href="https://docs.google.com/document/d/1KWuw-_odwboA40X7VMX06WYb755RZHzmEaUi3QuaYYE" target="_blank" rel="noopener" data-t="m_btn"></a>
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="in">
+    <h2 class="serif big cvh" data-t="cv_h"></h2>
+    <div class="cv" id="cvl"></div>
+  </div>
+</section>
+
+<section class="band pinkband">
+  <div class="in">
+    <div class="two js">
+      <div>
+        <p class="kick" data-t="js_k"></p>
+        <h2 class="serif" data-t="js_h"></h2>
+        <p class="lead" data-t="js_p"></p>
+        <video autoplay muted loop playsinline preload="metadata" poster="img/l-calendula.jpg" aria-label="Récolte de fleurs de calendula"><source src="vid/recolte.mp4" type="video/mp4"></video>
+      </div>
+      <dl id="jsl"></dl>
+    </div>
+    <div class="mvp" id="mvp"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in two rf">
+    <div>
+      <h2 class="serif" data-t="rf_h"></h2>
+      <ul class="no" id="rfl"></ul>
+      <img src="img/m-rituel-a-deux.jpg" alt="Lubrifiant massage gourmand Goliate Intimacy">
+    </div>
+    <div>
+      <p class="kick" data-t="ap_k"></p>
+      <h2 class="serif" data-t="ap_h"></h2>
+      <p class="serif q" data-t="ap_q"></p>
+      <p data-t="ap_p"></p>
+      <ul class="yes" id="apl"></ul>
+    </div>
+  </div>
+  <div class="in facts4" id="facts"></div>
+</section>
+
+<section class="band" id="fondateur">
+  <div class="in fd">
+    <img src="img/fondateur.jpg" alt="Morgan Berlanga avec la gamme Goliate Intimacy" loading="lazy">
+    <div>
+      <p class="kick" data-t="fd_k"></p>
+      <blockquote data-t="fd_q"></blockquote>
+      <cite data-t="fd_c"></cite>
+    </div>
+  </div>
+</section>
+
+<section class="band shop" id="jardin">
+  <div class="in">
+    <p class="kick" data-t="jg_k"></p>
+    <h2 data-t="jg_h"></h2>
+    <p class="lead" data-t="jg_p"></p>
+    <figure class="shop-hero">
+      <img src="img/boutique-stand.jpg" alt="Stand Goliate Intimacy, jardin secret" loading="lazy">
+      <figcaption data-t="jg_cap"></figcaption>
+    </figure>
+    <div class="shop-duo">
+      <figure><img src="img/boutique-vitrine.jpg" alt="" loading="lazy" id="imv"><figcaption data-t="jg_v"></figcaption></figure>
+      <figure><img src="img/boutique-comptoir.jpg" alt="" loading="lazy" id="imc"><figcaption data-t="jg_c"></figcaption></figure>
+    </div>
+    <h3 class="shop-h" data-t="jg_th"></h3>
+    <div class="tips" id="tips"></div>
+    <div class="kit">
+      <div><p class="kick" data-t="kit_k"></p><h3 data-t="kit_h"></h3><p data-t="kit_p"></p></div>
+      <div class="kit-b" id="kitb"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="produits">
+  <div class="in">
+    <h2 data-t="p_h"></h2>
+    <p class="lead" data-t="p_lead"></p>
+    <div class="chips" id="chips" role="group"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band" id="nouveautes">
+  <div class="in">
+    <p class="kick" data-t="nx_k"></p>
+    <h2 data-t="nx_h"></h2>
+    <p class="lead" data-t="nx_lead"></p>
+    <div class="grid" id="nxgrid"></div>
+  </div>
+</section>
+
+<section class="band sxband" id="sextoys">
+  <div class="in">
+    <p class="kick" data-t="sx_k"></p>
+    <h2 data-t="sx_h"></h2>
+    <p class="lead" data-t="sx_lead"></p>
+    <div class="grid" id="sxgrid"></div>
+  </div>
+</section>
+
+<section class="band pinkband" id="charte">
+  <div class="in">
+    <h2 data-t="c_h"></h2>
+    <p class="lead" data-t="c_lead"></p>
+    <div class="pf">
+      <div><p class="kick" data-t="pf_k"></p><h3 data-t="pf_h"></h3><p data-t="pf_p"></p><div class="dls" id="dpf"></div></div>
+      <dl class="bl" id="bl"></dl>
+    </div>
+    <div class="logos">
+      <div style="background:#FEFCF6"><img src="img/logo.png" alt="Logo"></div>
+      <div style="background:#0D3B26"><img src="img/logo.png" alt="Logo" style="filter:brightness(0) invert(1)"></div>
+      <div style="background:#E692AE"><img src="img/logo.png" alt="Logo"></div>
+    </div>
+    <div class="sw" id="sw"></div>
+    <div class="type">
+      <div><div class="s" style="font-weight:700">Aa</div><b data-t="t1h"></b><br><span data-t="t1p"></span></div>
+      <div><div class="s" style="font-weight:400">Aa</div><b data-t="t2h"></b><br><span data-t="t2p"></span></div>
+      <div><div class="s"><img src="img/logo.png" alt="Goliate Intimacy" style="height:44px;width:auto"></div><b data-t="t3h"></b><br><span data-t="t3p"></span></div>
+    </div>
+    <div class="rules">
+      <div><h3 data-t="lw_h"></h3><ol class="laws" id="laws"></ol></div>
+      <div><h3 data-t="ex_h"></h3><ul class="yes" id="exl"></ul></div>
+    </div>
+    <div class="dlwrap"><h3 data-t="lg_h"></h3><div class="dls" id="dlogo"></div></div>
+    <div class="row" style="margin-top:24px"><a class="btn" href="https://drive.google.com/drive/folders/1WN1PCMKjcMdNkFrAiHvcR2-jVJG-rSc6" target="_blank" rel="noopener" data-t="c_btn"></a></div>
+  </div>
+</section>
+
+<section class="band" id="medias">
+  <div class="in">
+    <div class="galnav"><button id="prev" aria-label="←">←</button><button id="next" aria-label="→">→</button></div>
+    <h2 data-t="g_h"></h2>
+    <p class="lead" data-t="g_lead"></p>
+    <div class="gal" id="gal" tabindex="0"></div>
+    <div class="links" id="mlinks"></div>
+    <div class="kit mkit"><p data-t="mk_p"></p><div class="kit-b"><a href="mailto:btob@goliate.com"><span data-t="mk_b"></span><span aria-hidden="true">→</span></a></div></div>
+  </div>
+</section>
+
+<section class="band" id="documents" style="padding-top:0">
+  <div class="in">
+    <h2 data-t="d_h"></h2>
+    <p class="lead" data-t="d_lead"></p>
+    <div class="docs" id="docs"></div>
+  </div>
+</section>
+
+<section class="band pinkband" id="certifications">
+  <div class="in">
+    <h2 data-t="k_h"></h2>
+    <div class="cert" id="cert"></div>
+  </div>
+</section>
+
+<div id="pdp" class="pdp" hidden></div>
+
+<footer class="band" id="contact">
+  <div class="in">
+    <img src="img/logo.png" alt="Goliate Intimacy">
+    <div>
+      <p data-t="ft"></p>
+      <p style="color:#fff;font:700 20px Helvetica,Arial,sans-serif">btob@goliate.com</p>
+    </div>
+    <a class="btn" href="https://drive.google.com/drive/folders/16RakbRLG6x-hUD9D01LCU2yfCnkVT2Wa" target="_blank" rel="noopener" data-t="ft_btn"></a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const D='https://drive.google.com/drive/folders/';
+const T={
+fr:{n1:'La marque',n2:'Produits',n3:'Charte graphique',n4:'Photos & vidéos',n5:'Catalogue & fiches',n6:'Certifications',n7:'Contact',drive:'Tout le Drive',
+h1:'Espace partenaires',hlead:'Tout ce qu’il vous faut pour présenter et vendre nos soins intimes bio : photos HD, vidéos, logos, charte graphique, catalogue et fiches techniques, au même endroit.',hb1:'Voir les produits',hb2:'Logos et charte',
+tiles:[['Photos & vidéos','HD par produit, vidéos de marque'],['Plateforme & charte','Plateforme de marque, logos, couleurs'],['Catalogue','Gamme complète à jour'],['Fiches techniques','Compositions, EAN, poids FR / EN'],['Certifications','COSMOS Organic et awards'],['Packagings 2026','Étuis et flacons']],
+m_h:'Une marque française de soins intimes certifiés bio',m_lead:'Goliate Intimacy crée des lubrifiants, huiles et soins pour le plaisir et le bien-être intime, avec des formules certifiées COSMOS Organic et fabriquées en France.',m_p:'Notre univers est pop, doux et assumé : du vert forêt pour la nature et la confiance, du rose pour la douceur et le plaisir. Utilisez les textes et visuels de cet espace tels quels pour vos fiches produit, vos réseaux sociaux et vos vitrines.',
+f1:'Organic, certifié par Ecocert',f2:'Formulé et fabriqué',f3:'Meilleur produit bio 2025 et 2026',m_btn:'Texte « À propos » FR / EN / ES',
+u_h:'Ce qui rend Goliate Intimacy unique',u1h:'Certifié COSMOS Organic',u1p:'Des formules aux ingrédients d’origine naturelle, contrôlées par Ecocert selon le référentiel COSMOS.',u2h:'Fabriqué en France',u2p:'Des produits formulés et conditionnés en France, avec un suivi qualité au plus près.',u3h:'Récompensé',u3p:'Meilleur produit bio 2025 pour le gel lubrifiant intime, 2026 pour le Baume Confort Intime, et label Excellence aux European Natural Beauty Awards.',
+p_h:'Les produits',p_lead:'Cliquez sur un cosmétique pour ouvrir sa fiche complète : bénéfices, composition, EAN, prix conseillés et visuels.',all:'Tous',cats:{L:'Lubrifiants',M:'Massage',S:'Soin',H:'Gels stimulants',N:'Nettoyant sextoy',X:'Sextoys'},more:'Photos et infos →',multi:'Plusieurs références',
+prod:['Gel lubrifiant intime','Gel Glisse Zone Postérieure','Sérum confort zone postérieure','Gel sensoriel féminin','Gel sensoriel masculin','Huile de massage sensorielle','Lubrifiant massage gourmand Noisette','Lubrifiant massage gourmand Coco','Lubrifiant massage gourmand Vanille','Bougies de massage','Baume Confort Intime','Nettoyant sextoy','Gel lavant équilibre intime','Brume intime déo & soin'],
+c_h:'Charte graphique',c_lead:'Logo, couleurs et typographies officielles (charte de juillet 2024). Cliquez sur une couleur pour copier son code.',cmyk:'CMJN',copied:'copié',
+col:['Vert forêt','Vert principal','Rose','Orange corail','Bleu clair','Rose intense','Ivoire','Jaune doré','Lilas'],
+t1h:'Titres : Helvetica Bold',t1p:'Toutes les accroches et titres.',t2h:'Textes : Helvetica Regular',t2p:'Descriptions, listes, textes courants.',t3h:'Logo : Chopper (modifiée)',t3p:'Police propre au logo, ne pas la recomposer : utilisez les fichiers fournis.',c_btn:'Télécharger logos et charte',
+g_h:'Photos & vidéos',g_lead:'Un aperçu de nos visuels. Les fichiers HD sont classés par produit dans le Drive.',
+gal:['Gel lubrifiant intime, campagne','Gel nettoyant sextoy, portrait','Gel sensoriel féminin, portrait','Lifestyle sur fond vert','Lifestyle à deux','Lifestyle','Lifestyle','Packshot avec macarons'],
+ml:[['Vidéos de marque','Films et formats réseaux'],['Bannières','Web et marketplaces'],['Échantillons','Visuels des samples'],['Trousse Goliate Intimacy','Photos de la trousse'],['Toutes les photos','Dossier complet par EAN'],['Film de marque','Présentation de 1 min 45']],
+d_h:'Catalogue & fiches techniques',d_lead:'Compositions, EAN, poids, tailles et packagings, en français et en anglais. Un clic lance le téléchargement, sans compte Google.',
+docs:[['Catalogue','La gamme complète, à jour.'],['Fiches produits FR','Composition, photo, EAN, poids, tailles.'],['Product sheets EN','Composition, EAN, size and weight.'],['Ingrédients et fonctions','Le rôle de chaque ingrédient.'],['Packagings 2026','Étuis, flacons et nouveaux designs.'],['À propos de Goliate Intimacy','Présentation de la marque FR / EN.']],
+k_h:'Certifications & récompenses',cert:[['Certificats COSMOS Organic','Attestations Ecocert et logos bio à afficher.'],['Awards','Prix et distinctions reçus par la marque.'],['Logo Meilleur produit bio','Le macaron 2025 pour vos fiches et vitrines.']],
+ft:'Une question, un visuel qui manque ?',ft_btn:'Ouvrir tout le Drive',mf_k:'Notre manifeste',mf_h:'Le désir à l’état naturel.',mf_lead:'La maison française du plaisir botanique. Nous transformons les plantes en rituels intimes, sensoriels, efficaces et certifiés bio.',mf_q:'Il existe en chacun de nous un jardin secret.',mf_p1:'Un espace intime, vivant, parfois sauvage, qui ne demande ni règles ni performance. Seulement du temps, de l’attention et l’envie d’explorer.',mf_p2:'Chez Goliate Intimacy, nous croyons que le plaisir commence par l’écoute du corps. Nous choisissons les plantes pour leur douceur, leurs sensations et leur capacité à transformer un geste ordinaire en rituel intime.',mf_p3:'Nos soins, huiles et lubrifiants sont imaginés en France pour prendre soin de la peau, éveiller les sens et rapprocher les corps. Des formules naturelles, vegan et certifiées bio, parce que l’intimité mérite la même exigence que le reste du corps.',mf_p4:'Seul, à deux ou autrement, chacun est libre de cultiver son plaisir à sa manière.',mf_sig:'Révèle ton jardin secret.',cv_h:'Le désir ne se commande pas.\nIl se cultive.',cv:[['Le plaisir commence par l’écoute du corps','Pas de performance, pas de résultat garanti. Une attention, un rythme, une sensation qui monte. Nous concevons pour ce temps-là.'],['Les plantes sont notre matière première','Chaque plante est choisie pour ce qu’elle apporte à la peau et aux sensations. Des formules courtes, lisibles, certifiées bio.'],['L’intimité mérite la même exigence que le reste du corps','Ce que l’on met sur les zones les plus délicates devrait être aussi clair qu’un soin visage. Nous ne cachons rien de nos formules.'],['Chacun est libre de cultiver son plaisir à sa manière','Seul, à deux ou autrement. Il n’existe pas une seule façon de prendre du plaisir, et aucun corps n’a besoin d’être corrigé.']],js_k:'Notre grande idée',js_h:'Le Jardin Secret, notre langage',js_p:'Un territoire qui organise tout ce que nous faisons : nos mots, nos images, nos formules et la manière dont nous vous accueillons.',js:[['Le jardin','Le corps, ses rythmes, ses zones sensibles et sa diversité.'],['La culture','Le désir se cultive ; il ne se commande pas.'],['Les plantes','L’origine de nos formules, la sensorialité et la preuve de naturalité.'],['Le secret','L’intimité, la liberté et le droit de se révéler à son rythme.'],['Les chemins','Les différentes manières d’explorer : seul, à deux ou autrement.']],mvp:[['Notre mission','Rendre l’intimité plus vivante grâce aux plantes, aux sensations et à une approche respectueuse du corps.'],['Notre vision','Faire du soin intime et du plaisir une même culture du bien-être.'],['Notre promesse','Réveiller les sens naturellement, pour mieux se retrouver seul, à deux ou autrement.']],rf_h:'Ce que nous refusons',rf:['La sexualité mécanique.','La performance comme seule mesure du plaisir.','Les formules opaques et les listes d’ingrédients illisibles.','Les produits intimes froids, cliniques ou honteux.','La promesse du « résultat garanti » plutôt que la sensation.'],ap_k:'Notre approche',ap_h:'Parler du plaisir sans gêne ni leçon',ap_q:'« Prenez le temps de faire monter l’envie. »',ap_p:'Nous ne vous promettrons jamais un résultat en trois minutes. Nos textures, nos parfums et nos rituels sont pensés pour ralentir : c’est là que les sensations montent.',ap:['Des listes d’ingrédients lisibles, sans parabènes, parfum de synthèse ni huile minérale.','Des conseils d’usage, jamais de discours de performance.','Un service client qui répond sans jugement, 7 jours sur 7.'],fx:[['Certifié bio','Formules certifiées par Ecocert, vegan, sans parfum de synthèse.'],['Fabriqué en France','Formulé et fabriqué avec des laboratoires partenaires locaux.'],['800 points de vente','Galeries Lafayette, Nocibé, Nature & Découvertes, pharmacies, magasins bio et love stores.'],['Primé','Meilleur produit bio 2025 et 2026, European Natural Beauty Awards.']],menu:'Menu',see:'Voir la fiche',back:'Tous les produits',sizes:'Contenances et références',size:'Contenance',ean:'EAN',rrp:'Prix public conseillé',wt:'Poids',dim:'Dimensions',pdl:'Photos HD du produit',pxls:'Fiche technique (Excel)',ben:'Bénéfices clés',chg:'Ce que le produit change',bef:'Aujourd’hui',aft:'Avec',inside:'Dedans',never:'Jamais',compo:'Composition',inci:'Ingrédients (INCI)',copyinci:'Copier l’INCI',usage:'Conseils d’utilisation',proof:'Reconnu et recommandé',faq:'Questions fréquentes',prev:'Produit précédent',next:'Produit suivant',lg_h:'Télécharger le logo',dl:'Télécharger',folder:'Dossier',d_lead2:'Les fichiers se téléchargent directement, sans compte Google.'},
+
+en:{n1:'The brand',n2:'Products',n3:'Brand guidelines',n4:'Photos & videos',n5:'Catalogue & sheets',n6:'Certifications',n7:'Contact',drive:'Full Drive',
+h1:'Partner hub',hlead:'Everything you need to present and sell our organic intimate care: HD photos, videos, logos, brand guidelines, catalogue and product sheets, all in one place.',hb1:'See the products',hb2:'Logos & guidelines',
+tiles:[['Photos & videos','HD by product, brand films'],['Brand platform & guidelines','Brand platform, logo, colours'],['Catalogue','The full, up-to-date range'],['Product sheets','Ingredients, EAN, weight FR / EN'],['Certifications','COSMOS Organic and awards'],['Packaging 2026','Boxes and bottles']],
+m_h:'A French brand of certified organic intimate care',m_lead:'Goliate Intimacy creates lubricants, oils and care products for pleasure and intimate well-being, with COSMOS Organic certified formulas made in France.',m_p:'Our world is pop, soft and confident: forest green for nature and trust, pink for softness and pleasure. Feel free to use the texts and visuals in this hub as they are for your product pages, social media and shop windows.',
+f1:'Organic, certified by Ecocert',f2:'Formulated and made',f3:'Best Organic Product 2025 and 2026',m_btn:'“About” text FR / EN / ES',
+u_h:'What makes Goliate Intimacy unique',u1h:'COSMOS Organic certified',u1p:'Formulas with ingredients of natural origin, checked by Ecocert against the COSMOS standard.',u2h:'Made in France',u2p:'Products formulated and filled in France, with close quality control.',u3h:'Award-winning',u3p:'Best Organic Product 2025 for the intimate lubricant gel, 2026 for the Intimate Comfort Balm, and an Excellence label at the European Natural Beauty Awards.',
+p_h:'The products',p_lead:'Click a cosmetic to open its full product page: benefits, ingredients, EAN, recommended prices and visuals.',all:'All',cats:{L:'Lubricants',M:'Massage',S:'Care',H:'Stimulating gels',N:'Sex toy cleanser',X:'Sex toys'},more:'Photos & info →',multi:'Several references',
+prod:['Intimate lubricant gel','Smooth Glide Gel – Back Area','Back area comfort serum','Female sensory gel','Masculine sensorial gel','Sensual massage oil','Gourmet massage lubricant Hazelnut','Gourmet massage lubricant Coconut','Gourmet massage lubricant Vanilla','Massage candles','Intimate Comfort Balm','Sex toy cleanser','Intimate balance wash','Intimate deo & care mist'],
+c_h:'Brand guidelines',c_lead:'Official logo, colours and typefaces (July 2024 guidelines). Click a colour to copy its code.',cmyk:'CMYK',copied:'copied',
+col:['Forest green','Main green','Pink','Coral orange','Light blue','Intense pink','Ivory','Golden yellow','Lilac'],
+t1h:'Headings: Helvetica Bold',t1p:'All headlines and titles.',t2h:'Body: Helvetica Regular',t2p:'Descriptions, lists, running text.',t3h:'Logo: Chopper (modified)',t3p:'Custom logo typeface, do not retype it: use the files provided.',c_btn:'Download logos & guidelines',
+g_h:'Photos & videos',g_lead:'A preview of our visuals. HD files are sorted by product in the Drive.',
+gal:['Intimate lubricant gel, campaign','Sex toy cleansing gel, portrait','Female sensual gel, portrait','Lifestyle on green','Lifestyle for two','Lifestyle','Lifestyle','Packshot with badges'],
+ml:[['Brand videos','Films and social formats'],['Banners','Web and marketplaces'],['Samples','Sample visuals'],['Goliate Intimacy pouch','Pouch photos'],['All photos','Full folder by EAN'],['Brand film','1 min 45 presentation, English subtitles']],
+d_h:'Catalogue & product sheets',d_lead:'Ingredients, EAN, weights, sizes and packaging, in French and English. One click starts the download, no Google account needed.',
+docs:[['Catalogue','The full, up-to-date range.'],['Product sheets FR','Ingredients, photo, EAN, weight, size.'],['Product sheets EN','Ingredients, EAN, size and weight.'],['Ingredients & functions','What each ingredient does.'],['Packaging 2026','Boxes, bottles and new designs.'],['About Goliate Intimacy','Brand presentation FR / EN.']],
+k_h:'Certifications & awards',cert:[['COSMOS Organic certificates','Ecocert certificates and organic logos to display.'],['Awards','Prizes and distinctions won by the brand.'],['Best Organic Product logo','The 2025 badge for your product pages and windows.']],
+ft:'A question, a missing visual?',ft_btn:'Open the full Drive',mf_k:'Our manifesto',mf_h:'Desire in its natural state.',mf_lead:'The French house of botanical pleasure. We turn plants into intimate rituals: sensory, effective and certified organic.',mf_q:'Inside each of us lies a secret garden.',mf_p1:'An intimate space, alive, sometimes wild, that asks for no rules and no performance. Only time, attention and the wish to explore.',mf_p2:'At Goliate Intimacy, we believe pleasure begins with listening to the body. We choose plants for their softness, their sensations and their power to turn an ordinary gesture into an intimate ritual.',mf_p3:'Our care products, oils and lubricants are created in France to care for the skin, awaken the senses and bring bodies closer. Natural, vegan, certified organic formulas, because intimacy deserves the same standards as the rest of the body.',mf_p4:'Alone, together or otherwise, everyone is free to cultivate their pleasure their own way.',mf_sig:'Reveal your secret garden.',cv_h:'Desire cannot be ordered.\nIt is cultivated.',cv:[['Pleasure begins with listening to the body','No performance, no guaranteed result. Attention, a rhythm, a rising sensation. We design for that moment.'],['Plants are our raw material','Each plant is chosen for what it brings to the skin and the senses. Short, readable, certified organic formulas.'],['Intimacy deserves the same standards as the rest of the body','What we put on our most delicate areas should be as clear as a face cream. We hide nothing in our formulas.'],['Everyone is free to cultivate their pleasure their own way','Alone, together or otherwise. There is no single way to experience pleasure, and no body needs fixing.']],js_k:'Our big idea',js_h:'The Secret Garden, our language',js_p:'A territory that shapes everything we do: our words, our images, our formulas and the way we welcome you.',js:[['The garden','The body, its rhythms, its sensitive areas and its diversity.'],['The cultivation','Desire is cultivated; it cannot be ordered.'],['The plants','The origin of our formulas, sensoriality and proof of naturalness.'],['The secret','Intimacy, freedom and the right to open up at your own pace.'],['The paths','The many ways to explore: alone, together or otherwise.']],mvp:[['Our mission','To make intimacy more alive through plants, sensations and a respectful approach to the body.'],['Our vision','To make intimate care and pleasure one shared culture of well-being.'],['Our promise','To awaken the senses naturally, to reconnect alone, together or otherwise.']],rf_h:'What we reject',rf:['Mechanical sexuality.','Performance as the only measure of pleasure.','Opaque formulas and unreadable ingredient lists.','Cold, clinical or shameful intimate products.','The promise of a “guaranteed result” instead of sensation.'],ap_k:'Our approach',ap_h:'Talking about pleasure without embarrassment or lecturing',ap_q:'“Take the time to let desire rise.”',ap_p:'We will never promise you a result in three minutes. Our textures, scents and rituals are designed to slow down: that is where sensations rise.',ap:['Readable ingredient lists, free from parabens, synthetic fragrance and mineral oil.','Usage tips, never performance talk.','Customer service that answers without judgement, 7 days a week.'],fx:[['Certified organic','Formulas certified by Ecocert, vegan, no synthetic fragrance.'],['Made in France','Formulated and made with local partner laboratories.'],['800 points of sale','Galeries Lafayette, Nocibé, Nature & Découvertes, pharmacies, organic stores and love stores.'],['Award-winning','Best Organic Product 2025 and 2026, European Natural Beauty Awards.']],menu:'Menu',see:'View product',back:'All products',sizes:'Sizes and references',size:'Size',ean:'EAN',rrp:'Recommended retail price',wt:'Weight',dim:'Dimensions',pdl:'Product HD photos',pxls:'Technical sheet (Excel)',ben:'Key benefits',chg:'What it changes',bef:'Today',aft:'With',inside:'Inside',never:'Never',compo:'Composition',inci:'Ingredients (INCI)',copyinci:'Copy INCI',usage:'How to use',proof:'Recognised and recommended',faq:'Frequently asked questions',prev:'Previous product',next:'Next product',lg_h:'Download the logo',dl:'Download',folder:'Folder',d_lead2:'Files download directly, no Google account needed.'},
+
+es:{n1:'La marca',n2:'Productos',n3:'Guía de marca',n4:'Fotos y vídeos',n5:'Catálogo y fichas',n6:'Certificaciones',n7:'Contacto',drive:'Todo el Drive',
+h1:'Espacio distribuidores',hlead:'Todo lo que necesitas para presentar y vender nuestros cuidados íntimos ecológicos: fotos HD, vídeos, logotipos, guía de marca, catálogo y fichas técnicas, en un solo lugar.',hb1:'Ver los productos',hb2:'Logotipos y guía',
+tiles:[['Fotos y vídeos','HD por producto, vídeos de marca'],['Plataforma y guía','Plataforma de marca, logo, colores'],['Catálogo','La gama completa y actualizada'],['Fichas técnicas','Composición, EAN, peso FR / EN'],['Certificaciones','COSMOS Organic y premios'],['Packaging 2026','Estuches y frascos']],
+m_h:'Una marca francesa de cuidados íntimos con certificación ecológica',m_lead:'Goliate Intimacy crea lubricantes, aceites y cuidados para el placer y el bienestar íntimo, con fórmulas certificadas COSMOS Organic y fabricadas en Francia.',m_p:'Nuestro universo es pop, suave y sin complejos: verde bosque para la naturaleza y la confianza, rosa para la suavidad y el placer. Usa los textos y visuales de este espacio tal cual en tus fichas de producto, redes sociales y escaparates.',
+f1:'Organic, certificado por Ecocert',f2:'Formulado y fabricado',f3:'Mejor Producto Ecológico 2025 y 2026',m_btn:'Texto «Sobre nosotros» FR / EN / ES',
+u_h:'Lo que hace única a Goliate Intimacy',u1h:'Certificado COSMOS Organic',u1p:'Fórmulas con ingredientes de origen natural, controladas por Ecocert según el estándar COSMOS.',u2h:'Fabricado en Francia',u2p:'Productos formulados y envasados en Francia, con un control de calidad cercano.',u3h:'Premiado',u3p:'Mejor Producto Ecológico 2025 para el gel lubricante íntimo, 2026 para el Bálsamo Confort Íntimo, y sello Excellence en los European Natural Beauty Awards.',
+p_h:'Los productos',p_lead:'Haz clic en un cosmético para abrir su ficha completa: beneficios, composición, EAN, precios recomendados y visuales.',all:'Todos',cats:{L:'Lubricantes',M:'Masaje',S:'Cuidado',H:'Geles estimulantes',N:'Limpiador de juguetes',X:'Juguetes'},more:'Fotos e información →',multi:'Varias referencias',
+prod:['Gel lubricante íntimo','Gel Deslizante Zona Posterior','Sérum confort zona posterior','Gel sensorial femenino','Gel sensorial masculino','Aceite de masaje sensorial','Lubricante de masaje gourmand Avellana','Lubricante de masaje gourmand Coco','Lubricante de masaje gourmand Vainilla','Velas de masaje','Bálsamo Confort Íntimo','Limpiador de juguetes sexuales','Gel limpiador equilibrio íntimo','Bruma íntima deo & cuidado'],
+c_h:'Guía de marca',c_lead:'Logotipo, colores y tipografías oficiales (guía de julio de 2024). Haz clic en un color para copiar su código.',cmyk:'CMYK',copied:'copiado',
+col:['Verde bosque','Verde principal','Rosa','Naranja coral','Azul claro','Rosa intenso','Marfil','Amarillo dorado','Lila'],
+t1h:'Títulos: Helvetica Bold',t1p:'Todos los titulares y títulos.',t2h:'Textos: Helvetica Regular',t2p:'Descripciones, listas, texto corrido.',t3h:'Logo: Chopper (modificada)',t3p:'Tipografía propia del logo, no la recompongas: usa los archivos proporcionados.',c_btn:'Descargar logotipos y guía',
+g_h:'Fotos y vídeos',g_lead:'Un adelanto de nuestros visuales. Los archivos HD están ordenados por producto en el Drive.',
+gal:['Gel lubricante íntimo, campaña','Gel limpiador de juguetes, retrato','Gel sensorial femenino, retrato','Lifestyle sobre verde','Lifestyle en pareja','Lifestyle','Lifestyle','Packshot con sellos'],
+ml:[['Vídeos de marca','Películas y formatos para redes'],['Banners','Web y marketplaces'],['Muestras','Visuales de las muestras'],['Neceser Goliate Intimacy','Fotos del neceser'],['Todas las fotos','Carpeta completa por EAN'],['Película de marca','Presentación de 1 min 45, subtítulos en inglés']],
+d_h:'Catálogo y fichas técnicas',d_lead:'Composición, EAN, pesos, tamaños y packaging, en francés e inglés. Un clic inicia la descarga, sin cuenta de Google.',
+docs:[['Catálogo','La gama completa y actualizada.'],['Fichas de producto FR','Composición, foto, EAN, peso, tamaño.'],['Fichas de producto EN','Composición, EAN, tamaño y peso.'],['Ingredientes y funciones','El papel de cada ingrediente.'],['Packaging 2026','Estuches, frascos y nuevos diseños.'],['Sobre Goliate Intimacy','Presentación de la marca FR / EN.']],
+k_h:'Certificaciones y premios',cert:[['Certificados COSMOS Organic','Certificados Ecocert y logotipos ecológicos para mostrar.'],['Premios','Premios y distinciones recibidos por la marca.'],['Logo Mejor producto ecológico','El sello 2025 para tus fichas y escaparates.']],
+ft:'¿Una pregunta, falta algún visual?',ft_btn:'Abrir todo el Drive',mf_k:'Nuestro manifiesto',mf_h:'El deseo en estado natural.',mf_lead:'La casa francesa del placer botánico. Transformamos las plantas en rituales íntimos: sensoriales, eficaces y con certificación ecológica.',mf_q:'En cada uno de nosotros existe un jardín secreto.',mf_p1:'Un espacio íntimo, vivo, a veces salvaje, que no pide reglas ni rendimiento. Solo tiempo, atención y ganas de explorar.',mf_p2:'En Goliate Intimacy creemos que el placer empieza por escuchar el cuerpo. Elegimos las plantas por su suavidad, sus sensaciones y su capacidad de convertir un gesto cotidiano en un ritual íntimo.',mf_p3:'Nuestros cuidados, aceites y lubricantes se crean en Francia para cuidar la piel, despertar los sentidos y acercar los cuerpos. Fórmulas naturales, veganas y con certificación ecológica, porque la intimidad merece la misma exigencia que el resto del cuerpo.',mf_p4:'Solo, en pareja o de otra manera, cada uno es libre de cultivar su placer a su manera.',mf_sig:'Revela tu jardín secreto.',cv_h:'El deseo no se ordena.\nSe cultiva.',cv:[['El placer empieza por escuchar el cuerpo','Sin rendimiento, sin resultado garantizado. Atención, un ritmo, una sensación que crece. Diseñamos para ese momento.'],['Las plantas son nuestra materia prima','Cada planta se elige por lo que aporta a la piel y a las sensaciones. Fórmulas cortas, legibles y con certificación ecológica.'],['La intimidad merece la misma exigencia que el resto del cuerpo','Lo que ponemos en las zonas más delicadas debería ser tan claro como una crema facial. No ocultamos nada de nuestras fórmulas.'],['Cada uno es libre de cultivar su placer a su manera','Solo, en pareja o de otra manera. No existe una única forma de sentir placer, y ningún cuerpo necesita ser corregido.']],js_k:'Nuestra gran idea',js_h:'El Jardín Secreto, nuestro lenguaje',js_p:'Un territorio que organiza todo lo que hacemos: nuestras palabras, nuestras imágenes, nuestras fórmulas y la manera en que te recibimos.',js:[['El jardín','El cuerpo, sus ritmos, sus zonas sensibles y su diversidad.'],['El cultivo','El deseo se cultiva; no se ordena.'],['Las plantas','El origen de nuestras fórmulas, la sensorialidad y la prueba de naturalidad.'],['El secreto','La intimidad, la libertad y el derecho a revelarse a tu ritmo.'],['Los caminos','Las distintas formas de explorar: solo, en pareja o de otra manera.']],mvp:[['Nuestra misión','Hacer la intimidad más viva gracias a las plantas, las sensaciones y un enfoque respetuoso del cuerpo.'],['Nuestra visión','Hacer del cuidado íntimo y del placer una misma cultura del bienestar.'],['Nuestra promesa','Despertar los sentidos de forma natural, para reencontrarse solo, en pareja o de otra manera.']],rf_h:'Lo que rechazamos',rf:['La sexualidad mecánica.','El rendimiento como única medida del placer.','Las fórmulas opacas y las listas de ingredientes ilegibles.','Los productos íntimos fríos, clínicos o vergonzosos.','La promesa del «resultado garantizado» en lugar de la sensación.'],ap_k:'Nuestro enfoque',ap_h:'Hablar del placer sin vergüenza ni sermones',ap_q:'«Tómate tu tiempo para que crezca el deseo.»',ap_p:'Nunca te prometeremos un resultado en tres minutos. Nuestras texturas, aromas y rituales están pensados para ir despacio: ahí es donde crecen las sensaciones.',ap:['Listas de ingredientes legibles, sin parabenos, perfume sintético ni aceite mineral.','Consejos de uso, nunca discursos de rendimiento.','Un servicio de atención al cliente que responde sin juzgar, 7 días a la semana.'],fx:[['Certificado ecológico','Fórmulas certificadas por Ecocert, veganas, sin perfume sintético.'],['Fabricado en Francia','Formulado y fabricado con laboratorios socios locales.'],['800 puntos de venta','Galeries Lafayette, Nocibé, Nature & Découvertes, farmacias, tiendas ecológicas y love stores.'],['Premiado','Mejor Producto Ecológico 2025 y 2026, European Natural Beauty Awards.']],menu:'Menú',see:'Ver la ficha',back:'Todos los productos',sizes:'Formatos y referencias',size:'Formato',ean:'EAN',rrp:'PVP recomendado',wt:'Peso',dim:'Dimensiones',pdl:'Fotos HD del producto',pxls:'Ficha técnica (Excel)',ben:'Beneficios clave',chg:'Lo que cambia',bef:'Hoy',aft:'Con',inside:'Contiene',never:'Nunca',compo:'Composición',inci:'Ingredientes (INCI)',copyinci:'Copiar el INCI',usage:'Modo de empleo',proof:'Reconocido y recomendado',faq:'Preguntas frecuentes',prev:'Producto anterior',next:'Producto siguiente',lg_h:'Descargar el logotipo',dl:'Descargar',folder:'Carpeta',d_lead2:'Los archivos se descargan directamente, sin cuenta de Google.'}
+};
+
+const ic={
+ photo:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="26" height="20" rx="4"/><circle cx="12" cy="14" r="3"/><path d="m4 24 8-7 6 5 4-3 7 5"/></svg>',
+ logo:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="12"/><path d="M10 16a6 6 0 0 0 12 0"/></svg>',
+ book:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 6h9a3 3 0 0 1 3 3v17a3 3 0 0 0-3-3H5zM27 6h-7a3 3 0 0 0-3 3v17a3 3 0 0 1 3-3h7z"/></svg>',
+ sheet:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="4" width="20" height="24" rx="3"/><path d="M11 11h10M11 16h10M11 21h6"/></svg>',
+ leaf:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 26C6 12 14 6 27 5c0 14-7 21-21 21zM6 26l12-12"/></svg>',
+ box:'<svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 3 12 6v14l-12 6-12-6V9zM4 9l12 6 12-6M16 15v14"/></svg>'
+};
+const TL=[['#E692AE','photo','#medias'],['#A8C7E7','logo','#charte'],['#E6BBD4','book','#documents'],['#F3D9A4','sheet','#documents'],['#B9DCC6','leaf','#certifications'],['#F4B8A2','box',D+'1q969HiMr96ZqumOp1PLLCB6A5An_HYF-']];
+const P=[
+ ['L','3770009273343','1TDuSjhUEFpugXgxEw8Vh9xPok83z1aZf','img/packshot.jpg'],
+ ['L','3770009273350','1P2EDXlt4KwvgxH-0gvr4SOxt_VOXsmLk','img/p-gelglisse.jpg'],
+ ['L','3770009273381','1D_NcZmvGuWaprzrLbSiIg61AtzhCDyz1','img/p-serum.jpg'],
+ ['H','3770009273398','1nqN5wxzNLPDb2XrsZBGj1LD_nweFgBrg','img/p-feminin.jpg'],
+ ['H','','','img/p-gel-masculin.jpg',1],
+ ['M','3770009273367','14MPDug7FuYowI91dMFwK0KUCq0jSdkmd','img/p-huile.jpg'],
+ ['ML','3760334800123','12B-_R0H7oQrXvasAinpCE5pRXH5KMcTb','img/p-gourmand.jpg'],
+ ['ML','3760334800543','1ZVNVlZVhJIhplsj1u69g8fLSYxWkQKZM','img/p-gourmand.jpg'],
+ ['ML','3760334800567','1RteRn-3zyEt-W5C9FizzUbKCcyPner-s','img/p-gourmand.jpg'],
+ ['M','','1AjlBSXTWNDyqOk9cddxlVtgxZ1BmnxAr','img/p-bougie.jpg'],
+ ['S','3760334800192','1lu1c24Zw4dqF6VjJ5UpduMZhUQAUv0D1','img/p-baume.jpg'],
+ ['N','3770009273374','1bFP6U1GZbDy9rpOH3ikEFpgvgxWhFy39','img/p-nettoyant.jpg'],
+ ['S','','','img/p-gel-lavant.jpg',1],
+ ['S','','','img/p-brume.jpg',1]
+];
+const SXF='1MZ6D0rcP79RaL4IueTnUPEX-324uxlFM';
+const C=[['#0D3B26','91 47 84 61'],['#3B8461','86 24 78 9'],['#E692AE','7 54 13 0'],['#DE5B35','7 75 83 1'],['#A8C7E7','38 14 2 0'],['#D6619D',''],['#FDF2DC',''],['#F5C559',''],['#B3A3CB','']];
+const PDL={es:new Set('baume-1 baume-2 baume-3 baume-4 dalia-1 dalia-2 dalia-3 dalia-4 elvio-1 elvio-2 elvio-3 elvio-4 g-vibs-1 g-vibs-2 g-vibs-3 gel-glisse-1 gel-glisse-2 gel-glisse-3 gel-sensoriel-feminin-1 gel-sensoriel-feminin-2 gel-sensoriel-feminin-3 gel-sensoriel-feminin-4 huile-massage-1 huile-massage-2 huile-massage-3 huile-massage-4 lubrifiant-intime-1 lubrifiant-intime-2 lubrifiant-intime-3 lubrifiant-intime-4 massage-gourmand-1 massage-gourmand-2 massage-gourmand-3 massage-gourmand-4 milo-1 milo-2 milo-3 milo-4 moonlit-1 moonlit-2 moonlit-3 moonlit-4 my-best-friend-1 my-best-friend-2 my-best-friend-3 my-best-friend-4 nettoyant-1 nettoyant-2 nettoyant-3 nettoyant-4 plop-1 plop-2 plop-3 plop-4 sena-1 sena-2 sena-3 sena-4 serum-posterieur-1 serum-posterieur-2 serum-posterieur-3 serum-posterieur-4 snake-1 snake-2 snake-3 snake-4'.split(' ')),en:new Set('baume-1 baume-2 baume-3 baume-4 dalia-2 dalia-3 dalia-4 elvio-2 elvio-3 elvio-4 g-vibs-1 g-vibs-2 g-vibs-3 gel-glisse-1 gel-glisse-2 gel-glisse-3 gel-sensoriel-feminin-1 gel-sensoriel-feminin-2 gel-sensoriel-feminin-4 huile-massage-1 huile-massage-2 huile-massage-3 huile-massage-4 lubrifiant-intime-1 lubrifiant-intime-2 lubrifiant-intime-3 lubrifiant-intime-4 massage-gourmand-1 massage-gourmand-2 massage-gourmand-3 milo-2 milo-3 milo-4 moonlit-2 moonlit-3 my-best-friend-2 my-best-friend-3 my-best-friend-4 nettoyant-1 nettoyant-3 nettoyant-4 plop-3 plop-4 sena-2 sena-3 sena-4 serum-posterieur-1 serum-posterieur-2 serum-posterieur-4 snake-2 snake-3'.split(' '))};const pdi=k=>PDL[L]&&PDL[L].has(k)?`img/pd/${L}/${k}.jpg`:`img/pd/${k}.jpg`;
+const G=['img/hero.jpg','img/pd/nettoyant-2.jpg','img/pd/gel-sensoriel-feminin-3.jpg','img/gg3.jpg','img/pd/serum-posterieur-3.jpg','img/leg.jpg','img/gg7.jpg','img/packshot.jpg'];
+const ML=['1iuaE8jAB6UdtzVpVUEinoNuyUsoHIyJp','113LmQO0fFs_sSYNRZQTFVpGplQhBZOvq','1PrM-E04jg_dpfV2VZl9efByPhL-lWb3Y','15g8gIaN8L4-KSmFIzEa32QjtzJn1ma-G','1U-M7XfVg3EZwW1RY66r-SC2mldY-YiDj'];
+const K=[[D+'1NllX9PsrdvzcnLu34ZQnTuo4Yo9BRPee','<path d="M24 4 8 10v12c0 10 7 18 16 22 9-4 16-12 16-22V10z"/><path d="m16 24 6 6 10-12"/>'],[D+'1KCl3zYYt5yXyp0QbcnIK8ntUpe7RBDbe','<circle cx="24" cy="20" r="12"/><path d="m17 30-4 14 11-5 11 5-4-14"/>'],[D+'1O4JDYMxWL9rC55Ji1PzBQYGPtcvfn9ID','<rect x="8" y="8" width="32" height="32" rx="6"/><path d="M16 26c3 4 13 4 16 0"/>']];
+const ext=' target="_blank" rel="noopener"';
+const U=id=>'https://drive.usercontent.google.com/download?id='+id+'&export=download';
+const TC={PDF:'#DE5B35',PNG:'#3B8461',JPG:'#3B8461',XLSX:'#0D3B26',DIR:'#A8C7E7'};
+// [type, size, href, [fr,en,es]]
+const LOGO=[
+ ['PNG','25 Ko','18NPYoCmLjM5oRlXw-9JTk-VyilF7YR_1',['Logo Goliate Intimacy vert, fond transparent','Goliate Intimacy logo, green, transparent','Logotipo Goliate Intimacy verde, fondo transparente']],
+ ['JPG','264 Ko','1eUPK7BPxN-PQqNvBYtOBIbPe1g5M1rUa',['Logo Goliate Intimacy vert, fond blanc','Goliate Intimacy logo, green, white background','Logotipo Goliate Intimacy verde, fondo blanco']],
+ ['PDF','63 Ko','1B960gfDxTTU8QCrcVJgURk4JeYTFp5YV',['Logo Goliate Intimacy vectoriel (impression)','Goliate Intimacy logo, vector (print)','Logotipo Goliate Intimacy vectorial (impresión)']],
+ ['PNG','60 Ko','19i4xVSMQiaq3WdKWS8ykjezB4MJhTTCa',['Logo marque vert, fond transparent','Brand mark, green, transparent','Logotipo de marca verde, fondo transparente']],
+ ['PDF','233 Ko','1O_Hm_qg_kI_G7qXR6mNKwU2OxAgLjfnH',['Logo marque vectoriel (impression)','Brand mark, vector (print)','Logotipo de marca vectorial (impresión)']]
+];
+const DOCS=[
+ ['PDF','3,3 Mo',U('1e_3X3POKLBgcvRA7onedizGomvjaq-5r'),['Catalogue Goliate Intimacy, français','Goliate Intimacy catalogue, French','Catálogo Goliate Intimacy, francés']],
+ ['PDF','6,7 Mo',U('1Bt_F_BPHx2QfhGklmwU3oXZtFJl2QFYU'),['Catalogue Goliate Intimacy, anglais (sept. 2026)','Goliate Intimacy catalogue, English (Sept. 2026)','Catálogo Goliate Intimacy, inglés (sept. 2026)']],
+ ['PDF','10,8 Mo',U('14MVkRwjKYJxqLoytsrZ7QufLLXXrsc9F'),['Catalogue US 2026','US catalogue 2026','Catálogo EE. UU. 2026']],
+ ['XLSX','89 Ko',U('1IeHY9Owm7tixE9jV3j5p1eJQQGRWiW0-'),['Fiches produits FR : composition, EAN, poids, tailles','Product sheets FR: ingredients, EAN, weight, size','Fichas de producto FR: composición, EAN, peso, tamaño']],
+ ['XLSX','39 Ko',U('15LUzpSYZ4wf7lIZiFWXrVzTyibLThhju'),['Fiches produits EN : composition, EAN, tailles','Product sheets EN: ingredients, EAN, size','Fichas de producto EN: composición, EAN, tamaño']],
+ ['PDF','',"https://docs.google.com/document/d/1KWuw-_odwboA40X7VMX06WYb755RZHzmEaUi3QuaYYE/export?format=pdf",['À propos de Goliate Intimacy (FR / EN / ES)','About Goliate Intimacy (FR / EN / ES)','Sobre Goliate Intimacy (FR / EN / ES)']],
+ ['DIR','',D+'13c0OO9OVzVvTUsIoy493_bFmAG-xpdQ7',['Ingrédients et études internationales','Ingredients and international studies','Ingredientes y estudios internacionales']],
+ ['DIR','',D+'1q969HiMr96ZqumOp1PLLCB6A5An_HYF-',['Packagings 2026','Packaging 2026','Packaging 2026']]
+];
+const CERTS=[
+ [['Certifications','Certifications','Certificaciones'],['Les certificats officiels à transmettre à vos acheteurs.','Official certificates to pass on to your buyers.','Certificados oficiales para tus compradores.'],K[0][1],[
+  ['PDF','399 Ko',U('1Oy1tZPKXeSrEkcK9hgkaDDqonAg--tW2'),['Certificat Ecocert COSMOS Organic (FR)','Ecocert COSMOS Organic certificate (FR)','Certificado Ecocert COSMOS Organic (FR)']],
+  ['PDF','397 Ko',U('1QUYc9f1qbzYKpR7ScQBmtIu6oQ3YKZ-3'),['Certificat Ecocert COSMOS Organic (EN)','Ecocert COSMOS Organic certificate (EN)','Certificado Ecocert COSMOS Organic (EN)']],
+  ['PDF','670 Ko',U('1gVqImqHSRdzFB7_n3c7sO4gVHa8hLdDZ'),['Certificat Cosmébio 2026','Cosmébio certificate 2026','Certificado Cosmébio 2026']],
+  ['PDF','195 Ko',U('1agqIgwv46pNJAlQIctfOAvnPCLOiocNt'),['Certificat vegan','Vegan certificate','Certificado vegano']]]],
+ [['Meilleur produit bio','Best Organic Product','Mejor Producto Ecológico'],['Les macarons à afficher sur vos fiches et en vitrine.','Badges to display on your product pages and in store.','Sellos para tus fichas y escaparates.'],K[2][1],[
+  ['PNG','152 Ko',U('1t9d6HIYQ8z38pUOLv7t4_76nw2HUsD4P'),['Macaron Meilleur produit bio 2025','Best Organic Product 2025 badge','Sello Mejor Producto Ecológico 2025']],
+  ['PNG','1,1 Mo',U('1-Oh0uz6rv5arLbBukzdLEjngd_dAqllD'),['Visuel Baume Confort Intime, Meilleur produit bio 2026','Intimate Comfort Balm visual, Best Organic Product 2026','Visual Bálsamo Confort Íntimo, Mejor Producto Ecológico 2026']],
+  ['DIR','',D+'1swOa6W4jTfJEKlRVfeJTAAk0g5yFfTGl',['Tous les fichiers 2026 (logos FR / EN)','All 2026 files (FR / EN logos)','Todos los archivos 2026 (logos FR / EN)']]]],
+ [['European Natural Beauty Awards','European Natural Beauty Awards','European Natural Beauty Awards'],['Label Excellence obtenu par la marque.','Excellence label awarded to the brand.','Sello Excellence obtenido por la marca.'],K[1][1],[
+  ['PNG','83 Ko',U('1W_uoObBWQFcp7kLz422R8zMGAEtNIBJn'),['Label Excellence, version noire','Excellence label, black','Sello Excellence, negro']],
+  ['PNG','93 Ko',U('18q_pFzFtxuRSBiRuyeip0Qwt4VMuIqqc'),['Label Excellence, version blanche','Excellence label, white','Sello Excellence, blanco']],
+  ['PNG','1,1 Mo',U('17qtazecykrWdMUIEFPDWx-EDjUN9LbwO'),['Visuel gel lubrifiant intime primé','Award visual, intimate lubricant gel','Visual premiado, gel lubricante íntimo']],
+  ['PNG','1,1 Mo',U('1o8Bmqutm8dDv9u6EOWW5oXZWcGIQeVOD'),['Visuel Baume Confort Intime primé','Award visual, Intimate Comfort Balm','Visual premiado, Bálsamo Confort Íntimo']]]]
+];
+const li=['fr','en','es'];
+const DI='<svg viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg>';
+const FI='<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>';
+const dl=(rows,t)=>rows.map(([k,sz,h,lab])=>`<a href="${h}"${h.startsWith('files/')?' download':ext}><i style="background:${TC[k]}">${k==='DIR'?'':k}${k==='DIR'?'<svg viewBox="0 0 24 24" style="stroke:#fff"><path d="M3 7h6l2 2h10v10H3z"/></svg>':''}</i><span><b>${lab[li.indexOf(L)]}</b><small>${k==='DIR'?t.folder:(t.dl+(sz?' · '+sz:''))}</small></span>${k==='DIR'?FI:DI}</a>`).join('');
+const $=id=>document.getElementById(id);
+let L='fr',cur='all',PD=null,SXD=null;
+const PID=['lubrifiant-intime','gel-glisse','serum-posterieur','gel-sensoriel-feminin','gel-masculin','huile-massage','massage-gourmand','massage-gourmand','massage-gourmand','','baume','nettoyant','gel-lavant','brume-intime'];
+const NIMG={'lubrifiant-intime':4,'gel-glisse':3,'serum-posterieur':4,'gel-sensoriel-feminin':4,'huile-massage':4,'massage-gourmand':4,'baume':4,'nettoyant':4,'gel-masculin':2};
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function prods(t){
+ const cats=['all',...['L','H','M','S','N','X'].filter(c=>P.some(p=>p[0].includes(c)))];
+ $('chips').innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${c}">${c==='all'?t.all:t.cats[c]}</button>`).join('');
+ const card=([[c,e,id,img,tz],i])=>c==='X'?`<article class="pc"><div class="im" style="background-image:url(${img})" role="img" aria-label="${t.prod[i]}" data-go="sextoys"></div><div class="bd"><span class="cat">${t.cats[c]}</span><h3>${t.prod[i]}</h3><small>${esc(t.sx_n)}</small><div class="acts"><a class="see" href="#sextoys">${esc(t.sx_all)} →</a></div></div></article>`:`<article class="pc"><div class="im" style="background-image:url(${img})" role="img" aria-label="${t.prod[i]}"${PID[i]&&PD?` data-go="p-${PID[i]}"`:''}>${tz?`<span class="soonb">${esc(t.soon)}</span>`:''}</div><div class="bd"><span class="cat">${t.cats[c[0]]}</span><h3>${t.prod[i]}</h3><small>${tz?esc(t.soon):e?'EAN '+e:t.multi}</small><div class="acts">${PID[i]&&PD?`<a class="see" href="#p-${PID[i]}">${t.see} →</a>`:''}${id?`<a class="dl" href="${D+id}"${ext}>${t.more}</a>`:''}</div></div></article>`;
+ $('grid').innerHTML=P.map((p,i)=>[p,i]).filter(([p])=>!p[4]&&(cur==='all'||p[0].includes(cur))).map(card).join('');
+ $('nxgrid').innerHTML=P.map((p,i)=>[p,i]).filter(([p])=>p[4]).map(card).join('');
+}
+
+Object.assign(T.fr,{jg_cap:"Notre stand 2027 · inspiration",jg_v:"Idée de vitrine",jg_c:"Idée de corner en boutique",jg_th:"4 règles pour une vitrine Goliate Intimacy",tips:[["Du vert et du corail", "Un fond vert profond, des touches de rose corail et de blanc. Ni rouge vif, ni noir."], ["Le végétal autour des produits", "Feuillages, fleurs, mousse : les produits se découvrent au cœur du jardin, jamais alignés comme en rayon."], ["Une seule phrase", "« Révèle ton jardin secret » plutôt que des prix barrés ou des pourcentages."], ["Suggérer, ne pas montrer", "Aucun visuel explicite en vitrine : des gestes, des plantes, des textures."]],kit_k:"Kit vitrine",kit_h:"Tout pour habiller votre boutique",kit_p:"Bannières, logos, photos HD et film de marque sont prêts à l’emploi. Besoin de PLV ou d’un visuel sur mesure ? Écrivez-nous : nous verrons ensemble comment vous accompagner dans la réalisation de votre projet.",kitb:["Nous écrire"],fd_k:'Le mot du fondateur',fd_q:'J’ai créé Goliate Intimacy avec une conviction simple : ce que l’on applique sur les zones les plus intimes mérite la même exigence que tout le reste. Pas de formule opaque, pas de promesse de performance : des plantes, des textures qui donnent envie, et le temps de faire monter le désir. Aujourd’hui, nos soins sont formulés et fabriqués en France, certifiés bio et vegan. Merci de faire grandir ce jardin secret avec nous.',fd_c:'Morgan Berlanga, fondateur de Goliate Intimacy',
+fm_k:'Notre film',fm_h:'La nature a du désir.',fm_p:'Un jardin luxuriant, des gestes rapprochés, une sensualité suggérée,\njamais démonstrative.',fm_btn:'Voir le film de marque',
+jg_k:"Le Jardin en boutique",jg_h:"Faites entrer le jardin secret dans votre boutique.",jg_p:"Un mur végétal, des fleurs corail, des présentoirs habillés de mousse : voici l’univers de notre stand 2027. Inspirez-vous-en pour votre vitrine ou votre corner.",
+mos:['Se retrouver','La récolte du calendula','Le rituel à deux','Une goutte d’huile','Effleurer','Toujours sur soi'],
+pf_k:'Plateforme de marque 2026',pf_h:'Tout ce qu’il faut savoir pour parler de nous',pf_p:'Nos phrases, notre voix, nos Dix Lois, notre univers visuel et ce que nous attendons de nos partenaires : la version complète et l’essentiel en deux pages.',
+pfd:['Plateforme de marque complète, 16 pages','L’essentiel en 2 pages, version partenaires'],
+bl:[['Descripteur','La maison française du plaisir botanique'],['Promesse','Le désir à l’état naturel'],['Tagline','Révèle ton jardin secret'],['Preuve','Bio, vegan et fabriqué en France']],
+lw_h:'Les Dix Lois, en bref',
+lw:['Du plaisir, jamais de la performance.','Inspirer, jamais culpabiliser.','Un produit est un rituel, pas une référence.','Raconter avant de vendre.','Écrire comme une maison française.','Suggérer plutôt que démontrer.','La botanique porte toujours du sens.','Les saisons rythment, pas les promotions.','Célébrer toutes les façons d’aimer.','Donner envie d’entrer plus loin dans le jardin.'],
+ex_h:'Ce que nous attendons de nos partenaires',
+ex:['Respecter la voix et les Dix Lois : suggérer, ne pas montrer ; inspirer, ne pas culpabiliser.','Tutoyer, avec douceur et respect, sur tous les supports.','Ne jamais présenter nos produits comme un traitement : aucune promesse médicale, aucun résultat garanti.','Rester exacts sur les preuves : bio certifié, vegan, fabriqué en France, eau de source. Rien de plus, rien d’inventé.','Employer un langage inclusif : « seul, à deux ou autrement ».','Éviter les promotions agressives et la fausse urgence.','Nous soumettre tout contenu sensible avant publication.']
+});
+Object.assign(T.en,{jg_cap:"Our 2027 stand · inspiration",jg_v:"Window idea",jg_c:"In-store corner idea",jg_th:"4 rules for a Goliate Intimacy window",tips:[["Green and coral", "A deep green backdrop with touches of coral pink and white. No bright red, no black."], ["Plants around the products", "Foliage, flowers, moss: products are discovered in the heart of the garden, never lined up like on a shelf."], ["One single line", "“Reveal your secret garden” rather than slashed prices or percentages."], ["Suggest, don’t show", "No explicit imagery in the window: gestures, plants, textures."]],kit_k:"Window kit",kit_h:"Everything to dress your store",kit_p:"Banners, logos, HD photos and brand film are ready to use. Need POS material or a custom visual? Write to us: together we’ll see how we can support you in bringing your project to life.",kitb:["Contact us"],fd_k:'A word from the founder',fd_q:'I created Goliate Intimacy with one simple conviction: what we apply to our most intimate areas deserves the same standards as everything else. No opaque formulas, no promise of performance: plants, textures that make you want more, and time to let desire build. Today, our care products are formulated and made in France, certified organic and vegan. Thank you for helping this secret garden grow with us.',fd_c:'Morgan Berlanga, founder of Goliate Intimacy',
+fm_k:'Our film',fm_h:'Nature has desire.',fm_p:'A lush garden, close gestures, a sensuality that is suggested,\nnever demonstrative.',fm_btn:'Watch the brand film',
+jg_k:"The Garden in store",jg_h:"Bring the secret garden into your store.",jg_p:"A living green wall, coral flowers, moss-covered plinths: this is the world of our 2027 stand. Use it as inspiration for your window or your corner.",
+mos:['Reconnect','The calendula harvest','A ritual for two','A drop of oil','Brush against','Always close'],
+pf_k:'Brand platform 2026',pf_h:'Everything you need to talk about us',pf_p:'Our brand lines, our voice, our Ten Laws, our visual universe and what we expect from our partners: the full edition and the essentials in two pages.',
+pfd:['Full brand platform, 16 pages','The essentials in 2 pages, partner edition'],
+bl:[['Descriptor','The French house of botanical pleasure'],['Promise','Desire, naturally.'],['Tagline','Reveal your secret garden'],['Proof','Certified organic, vegan and made in France']],
+lw_h:'The Ten Laws, in brief',
+lw:['Pleasure, never performance.','Inspire, never guilt.','A product is a ritual, not a reference.','Tell the story before selling.','Write like a French house.','Suggest rather than demonstrate.','Botany always carries meaning.','Seasons set the rhythm, not promotions.','Celebrate every way of loving.','Make people want to go deeper into the garden.'],
+ex_h:'What we expect from our partners',
+ex:['Respect the voice and the Ten Laws: suggest, do not show; inspire, do not guilt.','Speak directly, softly and respectfully to “you” on every channel.','Never present our products as a treatment: no medical claims, no guaranteed results.','Stay accurate on proof: certified organic, vegan, made in France, spring water. Nothing more, nothing invented.','Use inclusive language: “alone, together or otherwise”.','Avoid aggressive promotions and false urgency.','Respect local rules for intimate products and send us any sensitive content before publishing.']
+});
+Object.assign(T.es,{jg_cap:"Nuestro stand 2027 · inspiración",jg_v:"Idea de escaparate",jg_c:"Idea de córner en tienda",jg_th:"4 reglas para un escaparate Goliate Intimacy",tips:[["Verde y coral", "Un fondo verde profundo con toques de rosa coral y blanco. Ni rojo vivo ni negro."], ["Vegetación alrededor de los productos", "Follaje, flores, musgo: los productos se descubren en el corazón del jardín, nunca alineados como en un lineal."], ["Una sola frase", "«Revela tu jardín secreto» en lugar de precios tachados o porcentajes."], ["Sugerir, no mostrar", "Ningún visual explícito en el escaparate: gestos, plantas, texturas."]],kit_k:"Kit escaparate",kit_h:"Todo para vestir tu tienda",kit_p:"Banners, logotipos, fotos HD y película de marca están listos para usar. ¿Necesitas PLV o un visual a medida? Escríbenos: veremos juntos cómo acompañarte en la realización de tu proyecto.",kitb:["Escríbenos"],fd_k:'Unas palabras del fundador',fd_q:'Creé Goliate Intimacy con una convicción sencilla: lo que aplicamos en las zonas más íntimas merece la misma exigencia que todo lo demás. Nada de fórmulas opacas ni promesas de rendimiento: plantas, texturas que dan ganas y el tiempo para que crezca el deseo. Hoy, nuestros cuidados se formulan y fabrican en Francia, con certificación ecológica y veganos. Gracias por hacer crecer este jardín secreto con nosotros.',fd_c:'Morgan Berlanga, fundador de Goliate Intimacy',
+fm_k:'Nuestra película',fm_h:'La naturaleza tiene deseo.',fm_p:'Un jardín exuberante, gestos cercanos, una sensualidad sugerida,\nnunca explícita.',fm_btn:'Ver la película de marca',
+jg_k:"El Jardín en tienda",jg_h:"Lleva el jardín secreto a tu tienda.",jg_p:"Un muro vegetal, flores coral, expositores cubiertos de musgo: este es el universo de nuestro stand 2027. Inspírate en él para tu escaparate o tu córner.",
+mos:['Reencontrarse','La cosecha de caléndula','Un ritual en pareja','Una gota de aceite','Rozar','Siempre contigo'],
+pf_k:'Plataforma de marca 2026',pf_h:'Todo lo que necesitas para hablar de nosotros',pf_p:'Nuestras frases, nuestra voz, nuestras Diez Leyes, nuestro universo visual y lo que esperamos de nuestros socios: la versión completa y lo esencial en dos páginas.',
+pfd:['Plataforma de marca completa, 16 páginas','Lo esencial en 2 páginas, versión para socios'],
+bl:[['Descriptor','La casa francesa del placer botánico'],['Promesa','El deseo en estado natural'],['Tagline','Revela tu jardín secreto'],['Prueba','Ecológico, vegano y fabricado en Francia']],
+lw_h:'Las Diez Leyes, en breve',
+lw:['Placer, nunca rendimiento.','Inspirar, nunca culpabilizar.','Un producto es un ritual, no una referencia.','Contar antes de vender.','Escribir como una casa francesa.','Sugerir en lugar de demostrar.','La botánica siempre tiene sentido.','Las estaciones marcan el ritmo, no las promociones.','Celebrar todas las formas de amar.','Dar ganas de adentrarse en el jardín.'],
+ex_h:'Lo que esperamos de nuestros socios',
+ex:['Respetar la voz y las Diez Leyes: sugerir, no mostrar; inspirar, no culpabilizar.','Tutear, con suavidad y respeto, en todos los soportes.','No presentar nunca nuestros productos como un tratamiento: ninguna promesa médica, ningún resultado garantizado.','Ser exactos con las pruebas: ecológico certificado, vegano, fabricado en Francia, agua de manantial. Nada más, nada inventado.','Usar un lenguaje inclusivo: «solo, en pareja o de otra manera».','Evitar las promociones agresivas y la falsa urgencia.','Respetar las normas locales sobre productos íntimos y enviarnos cualquier contenido sensible antes de publicarlo.']
+});
+const MOS=[['img/l-couple.jpg','t'],['img/l-calendula.jpg','w'],['img/l-gourmand.jpg',''],['img/l-huile.jpg',''],['img/l-epaule.jpg','w'],['img/l-jean.jpg','']];
+const FILM={fr:'1gjRdWr2eS_mp4dBb7zRP1kmgc8xKgEhi',en:'1pbzCD9U46GwZ9cyuXelgp6nVCSzFEoXn',es:'1pbzCD9U46GwZ9cyuXelgp6nVCSzFEoXn'};
+const PF={fr:[['PDF','1,3 Mo',U('1qU9mnC-TuF_L8sIhFlCVG0siYrddG6h1')],['PDF','516 Ko',U('1NDOup0rlghWVMT2tg7SFckD9PN--tPWr')]],en:[['PDF','1,3 Mo',U('1w5G7FqAZ9XEXbIly41xOZu8sJXjbk5ej')],['PDF','516 Ko',U('1Kk1bVMBxfylAAj1AR6xJZ70xAi8kcIpB')]],es:[['PDF','1,3 Mo',U('1ADxboPOuMC7c6DbDut-BHw1CcNMCqmH-')],['PDF','516 Ko',U('1lHC6EXwCfj7cn2AxZv4akkGIwrdx9VpG')]]};
+Object.assign(T.fr,{"sx_refs":"Références et prix conseillé","sx_n":"9 références","sx_all":"Voir la gamme","n2x": "Sextoys", "sx_k": "Mon Amour by Goliate Intimacy", "sx_h": "Mon Amour : nos accessoires intimes", "sx_lead": "Neuf sextoys en silicone, rechargeables, livrés dans leur étui Mon Amour et garantis 1 an (+1 an offert sur enregistrement). Cliquez sur un produit pour ouvrir sa fiche : caractéristiques, EAN, prix conseillé, manuel et packaging.", "sx_see": "Voir la fiche", "sx_cat": "Sextoys · Mon Amour", "sx_col": "Coloris", "sx_specs": "Caractéristiques techniques", "sx_box": "Dans la boîte", "sx_steps": "Mode d’emploi", "sx_man": "Manuel d’utilisation (PDF)", "sx_pack": "Fichier packaging (PDF, impression)", "sx_ph": "Photos produits HD (FR, EN, ES)", "sx_dir": "Tous les fichiers Mon Amour sur le Drive", "sx_note": "Contenu repris de la fiche produit goliate.com."});
+Object.assign(T.en,{"sx_refs":"References and recommended price","sx_n":"9 references","sx_all":"See the range","n2x": "Sex toys", "sx_k": "Mon Amour by Goliate Intimacy", "sx_h": "Mon Amour: our intimate accessories", "sx_lead": "Nine rechargeable silicone toys, delivered in their Mon Amour box with a 1-year warranty (+1 year free on registration). Click a product to open its sheet: specifications, EAN, recommended price, manual and packaging.", "sx_see": "View sheet", "sx_cat": "Sex toys · Mon Amour", "sx_col": "Colour", "sx_specs": "Technical specifications", "sx_box": "In the box", "sx_steps": "How to use", "sx_man": "User manual (PDF)", "sx_pack": "Packaging file (PDF, print)", "sx_ph": "HD product photos (FR, EN, ES)", "sx_dir": "All Mon Amour files on the Drive", "sx_note": "Content taken from the goliate.com product page."});
+Object.assign(T.es,{"sx_refs":"Referencias y precio recomendado","sx_n":"9 referencias","sx_all":"Ver la gama","n2x": "Juguetes", "sx_k": "Mon Amour by Goliate Intimacy", "sx_h": "Mon Amour: nuestros accesorios íntimos", "sx_lead": "Nueve juguetes de silicona recargables, entregados en su caja Mon Amour y con 1 año de garantía (+1 año gratis al registrarlos). Haz clic en un producto para abrir su ficha: características, EAN, precio recomendado, manual y packaging.", "sx_see": "Ver la ficha", "sx_cat": "Juguetes · Mon Amour", "sx_col": "Color", "sx_specs": "Características técnicas", "sx_box": "En la caja", "sx_steps": "Modo de uso", "sx_man": "Manual de uso (PDF)", "sx_pack": "Archivo de packaging (PDF, impresión)", "sx_ph": "Fotos de producto HD (FR, EN, ES)", "sx_dir": "Todos los archivos Mon Amour en el Drive", "sx_note": "Contenido tomado de la ficha de producto de goliate.com."});
+Object.assign(T.fr,{mk_p:'Besoin d’autres photos, plus spécifiques ou dans une autre ambiance ? Écrivez-nous et voyons ensemble comment vous accompagner.',mk_b:'Nous écrire'});
+Object.assign(T.en,{mk_p:'Need other photos, more specific shots or a different mood? Write to us and let’s see together how we can support you.',mk_b:'Contact us'});
+Object.assign(T.es,{mk_p:'¿Necesitas otras fotos, más específicas o con otro ambiente? Escríbenos y veamos juntos cómo acompañarte.',mk_b:'Escríbenos'});
+Object.assign(T.fr,{soon:'Disponible courant 2027',soon_p:'Ce produit rejoint la gamme courant 2027. Composition, EAN, prix et visuels HD seront ajoutés ici dès le lancement. Pour en savoir plus en avant-première : btob@goliate.com.'});
+Object.assign(T.en,{soon:'Available in 2027',soon_p:'This product joins the range in 2027. Ingredients, EAN, prices and HD visuals will be added here at launch. For early information: btob@goliate.com.'});
+Object.assign(T.es,{soon:'Disponible en 2027',soon_p:'Este producto se incorpora a la gama en 2027. La composición, el EAN, los precios y las imágenes HD se añadirán aquí en el lanzamiento. Para más información: btob@goliate.com.'});
+Object.assign(T.fr,{nx_k:'À venir en 2027',nx_h:'Prochaines nouveautés',nx_lead:'Deux soins intimes et un gel stimulant rejoignent la gamme courant 2027. Les fiches complètes (EAN, prix, visuels HD) seront ajoutées au lancement.'});
+Object.assign(T.en,{nx_k:'Coming in 2027',nx_h:'Coming soon',nx_lead:'Two intimate care products and a stimulating gel join the range in 2027. Full sheets (EAN, prices, HD visuals) will be added at launch.'});
+Object.assign(T.es,{nx_k:'Próximamente en 2027',nx_h:'Próximas novedades',nx_lead:'Dos cuidados íntimos y un gel estimulante se incorporan a la gama en 2027. Las fichas completas (EAN, precios, imágenes HD) se añadirán en el lanzamiento.'});
+function render(){
+ const t=T[L];
+ document.documentElement.lang=L;
+ document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=t[el.dataset.t]});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+ $('tiles').innerHTML=TL.map(([c,i,h],k)=>`<a class="tile" style="background:${c}" href="${h}"${h.startsWith('http')?ext:''}>${ic[i]}<div><b>${t.tiles[k][0]}</b><br><span>${t.tiles[k][1]}</span></div></a>`).join('');
+ prods(t);
+ sxg(t);
+ $('sw').innerHTML=C.map(([h,k],i)=>`<button type="button" data-h="${h}"><i style="background:${h};${h==='#FDF2DC'?'border-bottom:1px solid #e6e1d6':''}"></i><span><b>${t.col[i]}</b>${h}${k?'<br>'+t.cmyk+' '+k:''}</span></button>`).join('');
+ $('gal').innerHTML=G.map((s,i)=>`<figure><img src="${s}" alt="${t.gal[i]}" loading="lazy"><figcaption>${t.gal[i]}</figcaption></figure>`).join('');
+ $('mlinks').innerHTML=[...ML,'FILM'].map((id,i)=>`<a href="${id==='FILM'?'https://drive.google.com/file/d/'+FILM[L]+'/view':D+id}"${ext}><span>${t.ml[i][0]}<small>${t.ml[i][1]}</small></span></a>`).join('');
+ $('docs').innerHTML=`<div class="dls">${dl(DOCS,t)}</div>`;
+ const MO=['motif-01','motif-03','motif-05','motif-06'];
+ $('cvl').innerHTML=t.cv.map(([h,p],i)=>`<div><img src="img/${MO[i]}.png" alt=""><h3>${h}</h3><p>${p}</p></div>`).join('');
+ $('jsl').innerHTML=t.js.map(([h,p])=>`<dt>${h}</dt><dd>${p}</dd>`).join('');
+ $('mvp').innerHTML=t.mvp.map(([h,p])=>`<div><b>${h}</b><p>${p}</p></div>`).join('');
+ $('rfl').innerHTML=t.rf.map(x=>`<li><span>${x}</span></li>`).join('');
+ $('apl').innerHTML=t.ap.map(x=>`<li><span>${x}</span></li>`).join('');
+ $('facts').innerHTML=t.fx.map(([h,p])=>`<div><b>${h}</b><span>${p}</span></div>`).join('');
+ const TI=['motif-02','motif-04','motif-05','motif-07'];
+ $('tips').innerHTML=t.tips.map(([h,p],i)=>`<div><img src="img/${TI[i]}.png" alt=""><b>${h}</b><span>${p}</span></div>`).join('');
+ const KH=['mailto:btob@goliate.com'];
+ $('kitb').innerHTML=t.kitb.map((x,i)=>`<a href="${KH[i]}"><span>${x}</span><span aria-hidden="true">→</span></a>`).join('');
+ $('imv').alt=t.jg_v;$('imc').alt=t.jg_c;
+ $('fmbtn').href='https://drive.google.com/file/d/'+FILM[L]+'/view';
+ $('dpf').innerHTML=dl(PF[L].map(([k,sz,h],i)=>[k,sz,h,[t.pfd[i],t.pfd[i],t.pfd[i]]]),t);
+ $('bl').innerHTML=t.bl.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+ $('laws').innerHTML=t.lw.map(x=>`<li>${x}</li>`).join('');
+ $('exl').innerHTML=t.ex.map(x=>`<li><span>${x}</span></li>`).join('');
+ $('dlogo').innerHTML=dl(LOGO.map(([k,sz,id,lab])=>[k,sz,U(id),lab]),t);
+ $('cert').innerHTML=CERTS.map(([h,sub,svg,rows])=>{const i=li.indexOf(L);return `<div class="cc"><svg viewBox="0 0 48 48">${svg}</svg><b>${h[i]}</b><span>${sub[i]}</span><div class="dls">${dl(rows,t)}</div></div>`}).join('');
+}
+function sxg(t){
+ if(!SXD){$('sxgrid').innerHTML='';return}
+ $('sxgrid').innerHTML=SXD.map(d=>{const x=d[L]||d.fr;return `<article class="pc"><div class="im" style="background-image:url(img/sx/${d.id}.jpg)" role="img" aria-label="${esc(x.name)}" data-go="p-${d.id}"></div><div class="bd"><span class="cat">${esc(x.cat)}</span><h3>${esc(x.name)}</h3><small>EAN ${esc(d.rows[0].ean)}${d.rows.length>1?' +1':''} · ${esc(t.rrp)} ${esc(d.rows[0].rrp)}</small><div class="acts"><a class="see" href="#p-${d.id}">${esc(t.sx_see)} →</a></div></div></article>`}).join('');
+ if(window.balanceGrids)balanceGrids();
+}
+const UC=id=>U(id)+'&confirm=t';
+function sxpdp(d){
+ const box=$('pdp'),t=T[L],x=d[L]||d.fr,id=d.id;
+ const ids=SXD.map(p=>p.id),k=ids.indexOf(id),pv=ids[(k+ids.length-1)%ids.length],nx=ids[(k+1)%ids.length];
+ const imgs=[`img/sx/${id}.jpg`,...Array.from({length:d.nimg||0},(_,n)=>pdi(`${id}-${n+1}`))];
+ const L3=li.indexOf(L);
+ box.innerHTML=`<div class="top"><a class="back" href="#sextoys">← ${esc(t.back)}</a></div>
+ <div class="band" style="padding-top:20px"><div class="in">
+  <div class="ph2">
+   <div class="pg"><img class="main" id="pmain" src="${esc(imgs[0])}" alt="${esc(x.name)}"><div class="thumbs" id="pth">${imgs.map((s,n)=>`<button type="button" aria-pressed="${n===0}" data-s="${esc(s)}" aria-label="${esc(x.name)} ${n+1}"><img src="${esc(s)}" alt=""></button>`).join('')}</div></div>
+   <div class="pi">
+    <span class="kick">${esc(t.sx_cat)} · ${esc(x.cat)}</span>
+    <h1>${esc(x.name)}</h1>
+    <p class="sub">${esc(x.subtitle)}</p>
+    <div class="badges">${(x.badges||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>
+    <h3>${esc(t.sx_refs)}</h3>
+    <div class="scroll"><table class="sz stack"><thead><tr><th>${esc(t.sx_col)}</th><th>${esc(t.ean)}</th><th>${esc(t.wt)}</th><th>${esc(t.dim)}</th><th>${esc(t.rrp)}</th></tr></thead><tbody>${d.rows.map(z=>`<tr><td data-l="${esc(t.sx_col)}"><b>${esc(z.color[L3])}</b></td><td data-l="${esc(t.ean)}">${esc(z.ean)}</td><td data-l="${esc(t.wt)}">${esc(z.weight||'–')}</td><td data-l="${esc(t.dim)}">${esc(z.dims)}</td><td data-l="${esc(t.rrp)}">${esc(z.rrp)}</td></tr>`).join('')}</tbody></table></div>
+    <div class="dls">${dl([['PDF',d.manSize,UC(d.man),[t.sx_man,t.sx_man,t.sx_man]],['PDF',d.packSize,UC(d.pack),[t.sx_pack,t.sx_pack,t.sx_pack]],['DIR','',D+(d.photos||SXF),[t.sx_ph,t.sx_ph,t.sx_ph]],['DIR','',D+SXF,[t.sx_dir,t.sx_dir,t.sx_dir]]],t)}</div>
+   </div>
+  </div>
+  ${(x.changes||[]).length?`<section class="psec"><h2>${esc(t.chg)}</h2><div class="chg">${x.changes.map(([a,b])=>`<div><span><small>${esc(t.bef)}</small>${esc(a)}</span><i>→</i><b><small>${esc(t.aft)} ${esc(x.name)}</small>${esc(b)}</b></div>`).join('')}</div></section>`:''}
+  <section class="psec sxio"><div><h2>${esc(t.sx_specs)}</h2><dl class="spec">${x.specs.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></div><div><h2>${esc(t.sx_box)}</h2><ul class="yes">${x.box.map(v=>`<li><span>${esc(v)}</span></li>`).join('')}</ul></div></section>
+  <section class="psec"><h2>${esc(t.sx_steps)}</h2><ol class="steps">${x.steps.map(([a,b])=>`<li><b>${esc(a)}</b> ${esc(b)}</li>`).join('')}</ol></section>
+  <div class="pnav"><a class="back" href="#p-${pv}">← ${esc(t.prev)}</a><a class="back" href="#p-${nx}">${esc(t.next)} →</a></div>
+ </div></div>`;
+ if(box.hidden){box.hidden=false;document.body.classList.add('pdp-open')}
+ box.scrollTop=0;
+ document.title=x.name+' · Mon Amour · Goliate Intimacy';
+ $('pth').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('pmain').src=b.dataset.s;$('pth').querySelectorAll('button').forEach(q=>q.setAttribute('aria-pressed',q===b))});
+ box.querySelector('.back').focus({preventScroll:true});
+}
+function pdp(){
+ const box=$('pdp'),h=location.hash.slice(1);
+ const id=h.startsWith('p-')?h.slice(2):'';
+ const sd=SXD&&SXD.find(x=>x.id===id);
+ if(sd)return sxpdp(sd);
+ const d=PD&&PD.find(x=>x.id===id);
+ if(!d){if(!box.hidden){box.hidden=true;document.body.classList.remove('pdp-open')}return}
+ const t=T[L],x=d[L]||d.fr,ci=PID.indexOf(id),card=P[ci];
+ const ids=PD.map(p=>p.id),k=ids.indexOf(id),pv=ids[(k+ids.length-1)%ids.length],nx=ids[(k+1)%ids.length];
+ const imgs=[card[3],...Array.from({length:NIMG[id]||0},(_,n)=>pdi(`${id}-${n+1}`))];
+ const lab=(z,n)=>(d['labels_'+L]||[])[n]||z.label;
+ const folder=D+card[2];
+ const L3=li.indexOf(L);
+ box.innerHTML=`<div class="top"><a class="back" href="#produits">← ${esc(t.back)}</a></div>
+ <div class="band" style="padding-top:20px"><div class="in">
+  <div class="ph2">
+   <div class="pg"><img class="main" id="pmain" src="${esc(imgs[0])}" alt="${esc(x.name)}"><div class="thumbs" id="pth">${imgs.map((s,n)=>`<button type="button" aria-pressed="${n===0}" data-s="${esc(s)}" aria-label="${esc(x.name)} ${n+1}"><img src="${esc(s)}" alt=""></button>`).join('')}</div></div>
+   <div class="pi">
+    <span class="kick">${esc(t.cats[card[0][0]])}</span>
+    <h1>${esc(x.name)}</h1>
+    <p class="sub">${esc(x.subtitle)}</p>
+    <div class="badges">${(x.badges||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>
+    ${d.teaser?`<p class="soonp"><b>${esc(t.soon)}</b>${esc(t.soon_p)}</p>`:''}
+    ${(d.sizes||[]).length?`<h3>${esc(t.sizes)}</h3>`:''}
+    ${(d.sizes||[]).length?`<div class="scroll"><table class="sz stack"><thead><tr><th>${esc(t.size)}</th><th>${esc(t.ean)}</th><th>${esc(t.wt)}</th><th>${esc(t.dim)}</th><th>${esc(t.rrp)}</th></tr></thead><tbody>${(d.sizes||[]).map((z,n)=>`<tr><td data-l="${esc(t.size)}"><b>${esc(lab(z,n))}</b></td><td data-l="${esc(t.ean)}">${esc(z.ean)}</td><td data-l="${esc(t.wt)}">${esc(z.weight)}</td><td data-l="${esc(t.dim)}">${esc(z.dims)}</td><td data-l="${esc(t.rrp)}">${esc(z.rrp)}</td></tr>`).join('')}</tbody></table></div>`:''}
+    ${d.teaser?'':`<div class="dls">${dl([['DIR','',folder,[t.pdl,t.pdl,t.pdl]],['XLSX','',U(L==='fr'?'1IeHY9Owm7tixE9jV3j5p1eJQQGRWiW0-':'15LUzpSYZ4wf7lIZiFWXrVzTyibLThhju'),[t.pxls,t.pxls,t.pxls]]],t)}</div>`}
+   </div>
+  </div>
+  ${x.benefits&&x.benefits.length?`<section class="psec"><h2>${esc(t.ben)}</h2><div class="ben">${x.benefits.map(([a,b])=>`<div><h3>${esc(a)}</h3><p>${esc(b)}</p></div>`).join('')}</div></section>`:''}
+  ${x.changes&&x.changes.length?`<section class="psec"><h2>${esc(t.chg)}</h2><div class="chg">${x.changes.map(([a,b])=>`<div><span><small>${esc(t.bef)}</small>${esc(a)}</span><i>→</i><b><small>${esc(t.aft)} ${esc(x.name)}</small>${esc(b)}</b></div>`).join('')}</div></section>`:''}
+  ${(x.inside||[]).length||(x.never||[]).length?`<section class="psec io"><div><h3>${esc(t.inside)}</h3><ul class="yes">${(x.inside||[]).map(v=>`<li><span>${esc(v)}</span></li>`).join('')}</ul></div><div><h3>${esc(t.never)}</h3><ul class="no">${(x.never||[]).map(v=>`<li><span>${esc(v)}</span></li>`).join('')}</ul></div></section>`:''}
+  ${(x.keyIngredients||[]).length||d.inci?`<section class="psec"><h2>${esc(t.compo)}</h2>
+   <div class="ki">${(x.keyIngredients||[]).map(([a,b])=>`<div><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>
+   ${d.inci?`<div class="inci"><h3>${esc(t.inci)}</h3><p id="pinci">${esc(d.inci)}</p><small>${esc(x.inciNote)}</small><button type="button" class="copy" id="pcopy">${esc(t.copyinci)}</button></div>`:''}
+  </section>`:''}
+  ${x.usage?`<section class="psec usage"><h2>${esc(t.usage)}</h2>${x.usage.split('\n').filter(Boolean).map(v=>`<p>${esc(v)}</p>`).join('')}</section>`:''}
+  ${x.proof&&x.proof.quote?`<section class="psec"><h2>${esc(t.proof)}</h2><div class="proof"><div><blockquote>${esc(x.proof.quote)}</blockquote><cite>${esc(x.proof.author)}${x.proof.role?' · '+esc(x.proof.role):''}</cite></div><div class="st">${(x.proof.stats||[]).map(([a,b])=>`<div><b>${esc(a)}</b>${esc(b)}</div>`).join('')}${x.proof.note?`<small>${esc(x.proof.note)}</small>`:''}</div></div></section>`:''}
+  ${(x.faq||[]).length?`<section class="psec faq"><h2>${esc(t.faq)}</h2>${x.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`:''}
+  <div class="pnav"><a class="back" href="#p-${pv}">← ${esc(t.prev)}</a><a class="back" href="#p-${nx}">${esc(t.next)} →</a></div>
+ </div></div>`;
+ if(box.hidden){box.hidden=false;document.body.classList.add('pdp-open')}
+ box.scrollTop=0;
+ document.title=x.name+' · Goliate Intimacy';
+ $('pth').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('pmain').src=b.dataset.s;$('pth').querySelectorAll('button').forEach(q=>q.setAttribute('aria-pressed',q===b))});
+ const cp=$('pcopy');if(cp)cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(d.inci);say(t.copyinci+' ✓')}catch(_){say(t.copyinci)}});
+ box.querySelector('.back').focus({preventScroll:true});
+}
+function setLang(l){if(!T[l])return;L=l;try{localStorage.setItem('gi-lang',l)}catch(_){}render();pdp()}
+
+let saved=null;try{saved=localStorage.getItem('gi-lang')}catch(_){}
+const nav=(navigator.language||'fr').slice(0,2);
+L=T[saved]?saved:(T[nav]?nav:'en');
+render();
+
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.l)});
+const bur=$('burger'),mn=$('mainnav');
+const closeMenu=()=>{mn.classList.remove('open');bur.setAttribute('aria-expanded','false')};
+bur.addEventListener('click',()=>{const o=!mn.classList.contains('open');mn.classList.toggle('open',o);bur.setAttribute('aria-expanded',String(o))});
+mn.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
+addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();if(location.hash.startsWith('#p-'))location.hash=SXD&&SXD.some(d=>'#p-'+d.id===location.hash)?'sextoys':'produits'}});
+const hdr=document.querySelector('header');
+const hro=new ResizeObserver(()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px'));hro.observe(hdr);
+$('grid').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash=g.dataset.go});
+const baseTitle=document.title;
+let lastY=null,wasP=location.hash.startsWith('#p-');
+addEventListener('hashchange',()=>{const isP=location.hash.startsWith('#p-');
+ if(isP&&!wasP)lastY=scrollY;
+ pdp();if(!isP)document.title=baseTitle;
+ if(!isP&&wasP&&lastY!==null){const y=lastY;lastY=null;scrollTo({top:y,behavior:'instant'});requestAnimationFrame(()=>scrollTo({top:y,behavior:'instant'}))}
+ wasP=isP});
+$('nxgrid').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash=g.dataset.go});
+fetch('sextoys.json?v=15').then(r=>r.ok?r.json():null).then(j=>{if(Array.isArray(j)){SXD=j;sxg(T[L]);pdp()}}).catch(()=>{});
+$('sxgrid').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash=g.dataset.go});
+fetch('products.json?v=15').then(r=>r.ok?r.json():null).then(j=>{if(Array.isArray(j)){PD=j;prods(T[L]);pdp()}}).catch(()=>{});
+$('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c==='X'){location.hash='sextoys';return}cur=b.dataset.c;prods(T[L])});
+const toast=$('toast');let tt;
+const say=x=>{toast.textContent=x;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),1600)};
+$('sw').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.h);say(b.dataset.h+' '+T[L].copied)}catch(_){say(b.dataset.h)}});
+const gal=$('gal');
+const step=d=>gal.scrollBy({left:d*gal.querySelector('figure').offsetWidth*1.05,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(rm)document.querySelectorAll('video').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
+ if(rm||!('IntersectionObserver' in window))return;
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ document.querySelectorAll('main .band .in, body > section.band .in, .film .ov').forEach(el=>{el.classList.add('rv');io.observe(el)});
+})();
+
+/* Grilles équilibrées : jamais une ligne orpheline (4 → 2+2, 6 → 3+3…) */
+(()=>{const SEL='.tips,.cv,.grid,.sw,.links,.dls,.cert,.facts4,.ben,.ki,.tiles,.mvp,.facts,.logos,.type';
+ let busy=false;
+ function bal(){if(busy)return;busy=true;
+  document.querySelectorAll(SEL).forEach(g=>{
+   if(getComputedStyle(g).display!=='grid'){return}
+   g.style.gridTemplateColumns='';
+   const items=[...g.children].filter(x=>getComputedStyle(x).display!=='none'),n=items.length;
+   const c=getComputedStyle(g).gridTemplateColumns.split(' ').filter(Boolean).length;
+   if(n<2||c<2||n%c===0||n<c&&false)return;
+   let k=0;for(let j=c;j>=2;j--){if(n%j===0){k=j;break}}
+   if(!k&&n%(c+1)===0&&g.clientWidth/(c+1)>=(g.classList.contains("sw")?100:140))k=c+1;
+   if(!k&&n<=3)k=1;
+   if(!k){const r=Math.ceil(n/c);k=Math.ceil(n/r)}
+   if(n<c)k=n;
+   if(k!==c)g.style.gridTemplateColumns=`repeat(${k},minmax(0,1fr))`;
+  });busy=false}
+ window.balanceGrids=bal;
+ let t;const q=()=>{clearTimeout(t);t=setTimeout(bal,60)};
+ addEventListener('resize',q);
+ new MutationObserver(q).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});
+ q();
+})();
+</script>
+</body>
+</html>
